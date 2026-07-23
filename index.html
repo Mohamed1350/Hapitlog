@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="HabitLog">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0a1628">
+<title>HabitLog</title>
+<link rel="apple-touch-icon" href="data:image/jpeg;base64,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">
+<link rel="icon" type="image/jpeg" href="data:image/jpeg;base64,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">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#111418;--surface:#1a1f26;--surface2:#222831;
+  --accent:#7ed957;--accent-dim:rgba(126,217,87,0.15);
+  --red:#f25c5c;--red-dim:rgba(242,92,92,0.15);
+  --text:#f0f0f0;--muted:#7a8a9a;--border:#2a3040;
+  --nav-bg:var(--surface);--card-bg:var(--surface);
+  --header-bg:var(--surface2);--input-bg:var(--surface2);
+  --stat-bg:var(--surface2);
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);height:100vh;width:100vw;display:flex;flex-direction:row;overflow:hidden;}
+
+/* NAV */
+.side-nav{display:flex;flex-direction:column;background:var(--nav-bg);border-right:1px solid var(--border);flex-shrink:0;z-index:100;width:64px;padding:12px 0;gap:2px;position:sticky;top:0;height:100vh;align-self:flex-start;}
+.nav-item{display:flex;flex-direction:column;align-items:center;gap:3px;padding:10px 4px;cursor:pointer;color:var(--muted);font-size:9px;font-weight:600;border-radius:12px;margin:0 5px;transition:all .15s;}
+.nav-item.active{color:var(--accent);background:var(--accent-dim);}
+.nav-item:hover{background:var(--accent-dim);}
+.nav-icon{font-size:20px;}
+
+/* PAGES */
+.pages{flex:1;min-height:0;display:flex;flex-direction:column;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;touch-action:pan-y;max-width:100%;}
+.page{display:flex;flex-direction:column;width:100%;flex-shrink:0;min-height:100vh;}
+.page#page-footer{min-height:unset;}
+
+/* TOP BAR */
+.top-bar{position:sticky;top:0;z-index:50;background:var(--card-bg);border-bottom:1px solid var(--border);padding:8px 12px;display:flex;align-items:center;justify-content:space-between;flex-shrink:0;}
+.top-bar-title{font-size:18px;font-weight:800;color:var(--text);}
+.icon-btn{background:var(--stat-bg);border:1px solid var(--border);border-radius:12px;width:36px;height:36px;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:17px;color:var(--text);flex-shrink:0;}
+.icon-btn:active{opacity:.7;}
+
+/* MONTHLY STATS */
+.monthly-stats-bar{background:var(--card-bg);padding:6px 10px 8px;flex-shrink:0;}
+.mstats-row{display:flex;gap:8px;margin-bottom:6px;}
+.mstat{flex:1;background:var(--stat-bg);border-radius:14px;padding:8px;text-align:center;}
+.mstat-val{font-size:16px;font-weight:800;color:var(--accent);}
+.mstat-lbl{font-size:10px;color:var(--muted);margin-top:2px;}
+.prog-row{display:flex;align-items:center;gap:8px;}
+.prog-bg{flex:1;height:10px;background:var(--border);border-radius:10px;overflow:hidden;}
+.prog-fill{height:100%;background:var(--accent);border-radius:10px;transition:width .4s;}
+.prog-pct{font-size:12px;font-weight:700;color:var(--accent);min-width:36px;}
+
+.month-tabs-wrap{background:var(--card-bg);border-bottom:1px solid var(--border);flex-shrink:0;display:flex;overflow-x:auto;scrollbar-width:none;position:sticky;top:61px;z-index:40;}
+.month-tabs-wrap::-webkit-scrollbar{display:none;}
+.mtab{padding:9px 14px;font-size:12px;font-weight:600;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap;flex-shrink:0;}
+.mtab.active{color:var(--accent);border-bottom-color:var(--accent);}
+
+/* TABLE */
+.table-outer{overflow-x:auto;overflow-y:visible;flex-shrink:0;width:100%;}
+table{border-collapse:separate;border-spacing:3px;min-width:max-content;padding:8px;}
+.c-habit{position:sticky;left:0;z-index:10;background:var(--card-bg);min-width:140px;max-width:155px;}
+thead th{background:var(--header-bg);font-size:10px;font-weight:600;color:var(--muted);text-align:center;padding:5px 3px;border-radius:8px;}
+thead th.c-habit{background:var(--header-bg);color:var(--accent);text-align:left;padding:6px 10px;border-radius:10px;}
+.week-th{background:var(--header-bg) !important;color:var(--accent) !important;font-weight:700 !important;}
+.day-name{font-size:9px;color:var(--muted);display:block;}
+.day-num{font-size:11px;font-weight:700;color:var(--text);display:block;}
+.t-head{background:var(--accent-dim) !important;}
+.t-head .day-num{color:var(--accent);}
+tbody td{text-align:center;padding:1px;}
+tbody td.c-habit{text-align:left;padding:2px 6px;background:var(--card-bg);}
+.hci{display:flex;align-items:center;gap:6px;padding:4px 2px;}
+.hemoji{font-size:14px;}
+.hname{font-size:11px;font-weight:600;flex:1;overflow:hidden;text-overflow:ellipsis;color:var(--text);}
+.hdel{background:none;border:none;color:var(--border);cursor:pointer;font-size:12px;padding:2px 4px;display:none;}
+tbody tr:hover .hdel{display:inline;}
+.hdel:hover{color:var(--red);}
+
+/* NEGATIVE row */
+.neg-row td.c-habit{background:rgba(242,92,92,0.06);}
+.neg-badge{font-size:8px;background:var(--red-dim);color:var(--red);border-radius:5px;padding:1px 4px;margin-left:3px;}
+.ck.neg-done{background:rgba(242,92,92,0.25);color:#ff4444;}
+
+/* GROUP - plain, no card border */
+.group-header-row td{background:var(--accent-dim) !important;}
+.group-header-row td.c-habit{background:var(--accent-dim) !important;}
+.group-name-cell{display:flex;align-items:center;gap:6px;padding:5px 8px;cursor:pointer;}
+.group-toggle{font-size:10px;color:var(--muted);}
+.group-label{font-size:11px;font-weight:700;color:var(--accent);}
+.group-pct{font-size:10px;font-weight:600;color:var(--muted);margin-left:auto;}
+.group-ck{cursor:pointer;width:22px;height:22px;background:var(--accent-dim);border-radius:8px;display:inline-flex;align-items:center;justify-content:center;margin:2px;font-size:10px;color:var(--accent);font-weight:700;border:1.5px solid rgba(255,255,255,0.1);}
+.group-ck.all-done{background:var(--accent);border-color:var(--accent);color:var(--bg);font-size:12px;}
+.sub-row td.c-habit{background:rgba(255,255,255,0.02) !important;padding-left:18px !important;}
+.sub-ck{cursor:pointer;width:20px;height:20px;background:var(--stat-bg);border-radius:6px;display:inline-flex;align-items:center;justify-content:center;margin:2px;font-size:10px;transition:all .15s;}
+.sub-ck.done{background:var(--accent-dim);color:var(--accent);}
+.sub-ck.fut{opacity:.2;cursor:default;}
+
+/* CHECKBOXES */
+.ck{cursor:pointer;width:22px;height:22px;background:var(--stat-bg);border-radius:8px;display:inline-flex;align-items:center;justify-content:center;margin:2px;transition:all .15s;font-size:11px;}
+.ck.done{background:var(--accent-dim);color:var(--accent);}
+.ck.neg-done{background:var(--red-dim);color:var(--red);}
+.ck.tc{outline:2px solid var(--accent);outline-offset:1px;}
+.ck.tc-neg{outline:2px solid var(--red);outline-offset:1px;}
+.ck.fut{opacity:.2;cursor:default;}
+
+.stats-row td{padding:2px;}
+.stat-cell{background:var(--header-bg);border-radius:8px;font-size:10px;font-weight:600;color:var(--muted);padding:4px 3px;display:inline-block;width:100%;text-align:center;}
+.pct-cell .stat-cell{color:var(--accent);}
+.progcell{padding:2px 4px;}
+.minibar{height:5px;background:var(--border);border-radius:5px;overflow:hidden;margin-bottom:2px;}
+.minibar-fill{height:100%;background:var(--accent);border-radius:5px;}
+.minibar-fill.neg{background:var(--red);}
+.minipct{font-size:9px;color:var(--muted);}
+.empty-td{text-align:center;padding:30px;color:var(--muted);font-size:13px;}
+.add-btn-bar{padding:8px 10px;flex-shrink:0;}
+.add-btn-bar button{width:100%;padding:14px;border:2px dashed var(--accent);border-radius:16px;background:transparent;color:var(--accent);font-family:inherit;font-size:14px;font-weight:700;cursor:pointer;}
+.add-btn-bar button:active{background:var(--accent-dim);}
+
+/* WEEKLY — card on paper style */
+.weekly-inner{padding:8px;display:flex;flex-direction:column;gap:8px;}
+.week-nav-bar{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:var(--bg);padding:6px 0;z-index:30;}
+.wnav-btn{background:var(--stat-bg);border:1px solid var(--border);color:var(--text);width:36px;height:36px;border-radius:12px;cursor:pointer;font-size:18px;display:flex;align-items:center;justify-content:center;}
+.week-label-txt{font-size:14px;font-weight:700;color:var(--text);}
+.day-card{background:var(--card-bg);border-radius:20px;border:1px solid var(--border);overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.18);}
+.day-card.today-card{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-dim),0 2px 16px rgba(0,0,0,.22);}
+.day-card-hdr{background:var(--header-bg);padding:8px 12px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);}
+.day-card-name{font-size:14px;font-weight:800;color:var(--text);}
+.day-card-date{font-size:11px;color:var(--muted);}
+.day-card-pct{font-size:13px;font-weight:700;color:var(--accent);background:var(--accent-dim);border-radius:8px;padding:3px 8px;}
+.day-tasks-wrap{padding:6px 10px 10px;}
+.task-item{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:10px;cursor:pointer;transition:background .1s;margin-bottom:2px;border:1px solid transparent;}
+.task-item:active{background:var(--stat-bg);}
+.task-item.today-task{border-color:var(--border);}
+.task-chk{width:20px;height:20px;border-radius:7px;border:2px solid var(--border);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:11px;transition:all .12s;}
+.task-item.done-task .task-chk{background:var(--accent);border-color:var(--accent);color:var(--bg);font-weight:700;}
+.task-item.neg-done-task .task-chk{background:var(--red);border-color:var(--red);color:#fff;}
+.task-nm{font-size:13px;color:var(--text);flex:1;}
+.task-item.done-task .task-nm{text-decoration:line-through;color:var(--muted);}
+.task-item.neg-task .task-nm{color:var(--muted);}
+.task-item.neg-done-task .task-nm{color:var(--red);}
+.day-card-prog{height:3px;background:var(--border);}
+.day-card-prog-fill{height:100%;background:var(--accent);transition:width .4s;}
+
+/* CHARTS */
+.charts-inner{padding:12px;display:flex;flex-direction:column;gap:14px;}
+.chart-card{background:var(--card-bg);border-radius:20px;border:1px solid var(--border);padding:16px;}
+.chart-card-title{font-size:12px;font-weight:700;color:var(--muted);margin-bottom:14px;text-transform:uppercase;letter-spacing:.5px;}
+.stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.stat-card{background:var(--card-bg);border:1px solid var(--border);border-radius:18px;padding:16px;text-align:center;}
+.stat-big{font-size:26px;font-weight:800;color:var(--accent);}
+.stat-lbl{font-size:11px;color:var(--muted);margin-top:4px;}
+.hb-rows{display:flex;flex-direction:column;gap:10px;}
+.hb-row{display:flex;align-items:center;gap:8px;}
+.hb-em{font-size:15px;width:20px;text-align:center;}
+.hb-nm{font-size:11px;font-weight:600;color:var(--text);min-width:70px;max-width:70px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.hb-bg{flex:1;height:8px;background:var(--border);border-radius:8px;overflow:hidden;}
+.hb-fill{height:100%;background:var(--accent);border-radius:8px;}
+.hb-fill.neg{background:var(--red);}
+.hb-pct{font-size:11px;font-weight:700;color:var(--accent);min-width:32px;text-align:right;}
+.hb-pct.neg{color:var(--red);}
+
+/* PROGRESS */
+.progress-inner{padding:8px;display:flex;flex-direction:column;gap:8px;}
+.habit-detail-card{background:var(--card-bg);border:1px solid var(--border);border-radius:16px;padding:12px;}
+.habit-detail-card.neg-card{border-left:3px solid var(--red);}
+.hd-top{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+.hd-emoji{font-size:28px;}
+.hd-info{flex:1;}
+.hd-name{font-size:15px;font-weight:700;color:var(--text);}
+.hd-streak{font-size:12px;color:var(--muted);margin-top:3px;}
+.hd-pct{text-align:center;}
+.hd-pct-val{font-size:24px;font-weight:800;color:var(--accent);}
+.hd-pct-val.neg{color:var(--red);}
+.hd-pct-lbl{font-size:10px;color:var(--muted);}
+.heatmap{display:flex;gap:3px;flex-wrap:wrap;margin-bottom:14px;}
+.hm-dot{width:20px;height:20px;border-radius:6px;}
+.hd-counters{display:flex;gap:8px;}
+.hd-counter{flex:1;background:var(--stat-bg);border-radius:14px;padding:10px;text-align:center;}
+.hd-cval{font-size:18px;font-weight:800;color:var(--accent);}
+.hd-clbl{font-size:10px;color:var(--muted);margin-top:2px;}
+
+/* SETTINGS PAGE */
+.settings-inner{padding:8px;display:flex;flex-direction:column;gap:8px;}
+.settings-section-lbl{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;padding:4px 6px;}
+.habit-settings-card{background:var(--card-bg);border:1px solid var(--border);border-radius:18px;overflow:hidden;}
+.hset-row{display:flex;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid var(--border);}
+.hset-row:last-child{border-bottom:none;}
+.hset-emoji{font-size:20px;width:28px;text-align:center;}
+.hset-info{flex:1;}
+.hset-name{font-size:13px;font-weight:700;color:var(--text);}
+.hset-type{font-size:10px;color:var(--muted);margin-top:2px;}
+.hset-type.neg{color:var(--red);}
+.hset-type.grp{color:var(--accent);}
+.hset-actions{display:flex;gap:6px;}
+.hset-btn{padding:6px 12px;border-radius:10px;border:1px solid var(--border);background:var(--stat-bg);color:var(--text);font-family:inherit;font-size:11px;font-weight:600;cursor:pointer;}
+.hset-btn.del{border-color:var(--red-dim);color:var(--red);}
+.hset-btn:active{opacity:.7;}
+.drag-handle{color:var(--border);font-size:18px;cursor:grab;padding:0 4px;}
+
+/* THEME PANEL */
+.t-overlay{position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:300;display:none;align-items:flex-end;}
+.t-overlay.open{display:flex;}
+.t-panel{background:var(--card-bg);width:100%;border-radius:24px 24px 0 0;padding:20px 16px 40px;animation:sup .25s ease;max-height:92vh;overflow-y:auto;}
+@keyframes sup{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.t-panel h3{font-size:16px;font-weight:700;text-align:center;margin-bottom:14px;color:var(--text);}
+.t-tabs{display:flex;gap:6px;margin-bottom:16px;background:var(--stat-bg);border-radius:14px;padding:4px;}
+.t-tab{flex:1;padding:8px;border-radius:10px;border:none;background:none;font-family:inherit;font-size:12px;font-weight:600;color:var(--muted);cursor:pointer;}
+.t-tab.active{background:var(--card-bg);color:var(--text);}
+.t-section{display:none;}
+.t-section.active{display:block;}
+.t-lbl{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin-bottom:10px;margin-top:14px;}
+.presets{display:flex;gap:8px;flex-wrap:wrap;}
+.preset{display:flex;flex-direction:column;align-items:center;gap:4px;cursor:pointer;padding:8px 10px;border-radius:14px;border:2px solid transparent;background:var(--stat-bg);}
+.preset.active{border-color:var(--accent);}
+.preset-dot{width:26px;height:26px;border-radius:50%;}
+.preset-name{font-size:9px;font-weight:600;color:var(--muted);}
+
+/* ===== MOBILE ONLY (max-width: 600px) ===== */
+@media (max-width:600px){
+  body{flex-direction:column;}
+
+  /* Bottom nav */
+  .side-nav{width:100%;height:52px;flex-direction:row;border-right:none;border-top:1px solid var(--border);padding:0;gap:0;position:fixed;bottom:0;top:unset;align-self:unset;z-index:200;justify-content:space-around;align-items:center;}
+  .nav-item{flex-direction:column;padding:4px 2px;font-size:8px;flex:1;border-radius:8px;margin:3px 2px;}
+  .nav-icon{font-size:17px;}
+
+  /* Pages */
+  .pages{padding-bottom:52px;overflow-x:hidden;}
+  .page{min-height:calc(100vh - 52px);}
+
+  /* Top bar */
+  .top-bar{padding:7px 8px;}
+  .top-bar-title{font-size:14px;}
+  .icon-btn{width:32px;height:32px;font-size:15px;}
+
+  /* Monthly stats compact */
+  .mstats-row{gap:5px;}
+  .mstat{padding:6px 4px;border-radius:10px;}
+  .mstat-val{font-size:14px;}
+  .mstat-lbl{font-size:9px;}
+  .prog-bg{height:7px;}
+
+  /* TABLE - scrolls inside, page stays fixed */
+  .table-outer{overflow-x:auto !important;-webkit-overflow-scrolling:touch;width:100%;max-width:100vw;}
+  .c-habit{position:sticky !important;left:0 !important;z-index:15 !important;min-width:72px !important;max-width:82px !important;font-size:9px;background:var(--card-bg) !important;}
+  thead th.c-habit{background:var(--header-bg) !important;}
+  .neg-row td.c-habit{background:rgba(242,92,92,0.08) !important;}
+  .group-header-row td.c-habit{background:var(--accent-dim) !important;}
+  .sub-row td.c-habit{background:rgba(255,255,255,0.02) !important;}
+  .ck,.group-ck,.sub-ck{width:26px !important;height:26px !important;border-radius:7px;font-size:10px;margin:2px !important;}
+  thead th{padding:3px 1px !important;font-size:9px;}
+  .day-name{font-size:8px;display:block;}
+  .day-num{font-size:9px;font-weight:700;display:block;}
+  .week-th{font-size:8px;padding:2px 1px !important;}
+  .hname{font-size:9px;}
+  .hemoji{font-size:12px;}
+  .hci{gap:3px;padding:2px 3px;}
+  .progcell{display:none;}
+  .stat-cell{font-size:8px;padding:2px 1px;}
+
+  /* Add habit */
+  .add-btn-bar{padding:7px 6px;}
+  .add-btn-bar button{padding:11px;font-size:13px;}
+
+  /* Weekly - show current week only via JS, compact cards */
+  .weekly-inner{padding:6px;gap:6px;}
+  .day-card{border-radius:14px;}
+  .day-card-hdr{padding:7px 10px;}
+  .day-card-name{font-size:13px;}
+  .day-card-date{font-size:10px;}
+  .day-card-pct{font-size:12px;padding:2px 7px;}
+  .day-tasks-wrap{padding:5px 8px 8px;}
+  .task-item{padding:8px 8px;border-radius:10px;margin-bottom:3px;}
+  .task-chk{width:24px;height:24px;border-radius:8px;font-size:13px;}
+  .task-nm{font-size:13px;}
+
+  /* Progress */
+  .progress-inner{padding:6px;gap:6px;}
+  .habit-detail-card{padding:10px;border-radius:14px;}
+  .hd-emoji{font-size:24px;}
+  .hd-name{font-size:14px;}
+  .hd-pct-val{font-size:20px;}
+  .hm-dot{width:16px;height:16px;border-radius:5px;}
+  .hd-counter{padding:8px;}
+  .hd-cval{font-size:16px;}
+
+  /* Settings */
+  .settings-inner{padding:6px;gap:6px;}
+  .hset-row{padding:9px 10px;}
+
+  /* Modals - bottom sheet */
+  .t-panel{border-radius:20px 20px 0 0;padding:16px 14px 36px;}
+  .modal{border-radius:20px 20px 0 0;padding:16px 14px 32px;}
+  .share-panel{border-radius:20px 20px 0 0;padding:16px 14px 36px;}
+
+  /* Color */
+  .color-target-row{gap:4px;}
+  .color-target{font-size:10px;padding:4px 6px;}
+  .cswatch{width:26px;height:26px;}
+
+  /* Footer */
+  #page-footer > div:first-child{padding:28px 14px 36px;}
+}
+
+.cpicker-type-row{display:flex;gap:6px;margin-bottom:14px;background:var(--stat-bg);border-radius:12px;padding:3px;}
+.cpicker-type-btn{flex:1;padding:7px;border-radius:9px;border:none;background:none;font-family:inherit;font-size:11px;font-weight:600;color:var(--muted);cursor:pointer;transition:all .15s;}
+.cpicker-type-btn.active{background:var(--card-bg);color:var(--text);box-shadow:0 1px 4px rgba(0,0,0,.2);}
+.cpicker-section{display:none;}
+.cpicker-section.active{display:block;}
+/* Grid picker */
+.color-grid{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;margin-bottom:12px;border-radius:12px;overflow:hidden;}
+.cg-cell{width:100%;aspect-ratio:1;cursor:pointer;border-radius:4px;border:2px solid transparent;transition:transform .1s;}
+.cg-cell:active{transform:scale(.85);}
+.cg-cell.sel{border-color:var(--text);transform:scale(1.08);}
+/* Sliders picker */
+.slider-wrap{margin-bottom:16px;}
+.slider-label{font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px;}
+.color-slider{-webkit-appearance:none;appearance:none;width:100%;height:22px;border-radius:11px;outline:none;cursor:pointer;border:none;}
+.color-slider::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:26px;height:26px;border-radius:50%;background:#fff;border:3px solid rgba(0,0,0,.3);box-shadow:0 2px 6px rgba(0,0,0,.4);cursor:pointer;}
+/* Preview + hex */
+.cpicker-preview-row{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+.cpicker-preview{width:44px;height:44px;border-radius:12px;border:2px solid var(--border);flex-shrink:0;}
+.cpicker-hex{flex:1;background:var(--stat-bg);border:1.5px solid var(--border);border-radius:10px;padding:10px 12px;font-size:14px;font-weight:600;color:var(--text);font-family:inherit;outline:none;width:100%;}
+.cpicker-hex:focus{border-color:var(--accent);}
+.cpicker-apply{padding:10px 20px;border:none;border-radius:10px;background:var(--accent);color:var(--bg);font-family:inherit;font-size:13px;font-weight:700;cursor:pointer;}
+.color-target-row{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px;}
+.color-target{padding:7px 12px;border-radius:10px;border:1.5px solid var(--border);background:var(--stat-bg);font-family:inherit;font-size:11px;font-weight:600;color:var(--muted);cursor:pointer;}
+.color-target.active{border-color:var(--accent);color:var(--accent);}
+.color-swatches{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;}
+.cswatch{width:30px;height:30px;border-radius:8px;cursor:pointer;border:2px solid transparent;transition:transform .1s;}
+.cswatch:active{transform:scale(.88);}
+.cswatch.sel{border-color:var(--text);}
+
+.t-close{width:100%;padding:14px;border:none;border-radius:16px;background:var(--accent);color:var(--bg);font-family:inherit;font-size:14px;font-weight:800;cursor:pointer;margin-top:12px;}
+
+/* MODAL */
+.m-overlay{position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:400;display:none;align-items:flex-end;}
+.m-overlay.open{display:flex;}
+.modal{background:var(--card-bg);width:100%;border-radius:24px 24px 0 0;padding:20px 16px 36px;animation:sup .25s ease;max-height:92vh;overflow-y:auto;}
+.modal h3{font-size:16px;font-weight:700;text-align:center;margin-bottom:14px;color:var(--text);}
+.modal input{width:100%;border:1.5px solid var(--border);border-radius:14px;padding:13px 14px;font-size:15px;font-family:inherit;margin-bottom:12px;outline:none;background:var(--input-bg);color:var(--text);}
+.modal input:focus{border-color:var(--accent);}
+.type-toggle{display:flex;gap:6px;margin-bottom:12px;}
+.type-btn{flex:1;padding:9px 4px;border-radius:12px;border:2px solid var(--border);background:var(--stat-bg);font-family:inherit;font-size:11px;font-weight:700;cursor:pointer;color:var(--muted);}
+.type-btn.active-pos{border-color:var(--accent);color:var(--accent);background:var(--accent-dim);}
+.type-btn.active-neg{border-color:var(--red);color:var(--red);background:var(--red-dim);}
+.type-btn.active-grp{border-color:var(--accent);color:var(--accent);background:var(--accent-dim);}
+.epicker{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-bottom:14px;}
+.ep{font-size:22px;text-align:center;padding:6px 2px;border-radius:10px;cursor:pointer;border:2px solid transparent;background:var(--stat-bg);}
+.ep.sel{border-color:var(--accent);background:var(--accent-dim);}
+.ep-keyboard{width:100%;padding:9px;border:1.5px dashed var(--border);border-radius:10px;background:none;color:var(--muted);font-family:inherit;font-size:12px;cursor:pointer;margin-bottom:12px;}
+.sub-editor{background:var(--stat-bg);border-radius:14px;padding:12px;margin-bottom:12px;}
+.sub-editor-title{font-size:11px;font-weight:700;color:var(--muted);margin-bottom:8px;}
+.sub-item-row{display:flex;gap:8px;align-items:center;margin-bottom:6px;}
+.sub-item-row input{flex:1;margin-bottom:0;padding:9px 12px;font-size:13px;}
+.sub-rm{background:none;border:none;color:var(--muted);cursor:pointer;font-size:16px;padding:4px;}
+.sub-add-btn{width:100%;padding:8px;border:1.5px dashed var(--border);border-radius:8px;background:none;color:var(--muted);font-family:inherit;font-size:12px;cursor:pointer;}
+.modal-btns{display:flex;gap:10px;}
+.bcnl{flex:1;padding:13px;border:1.5px solid var(--border);border-radius:14px;background:var(--stat-bg);font-family:inherit;font-size:14px;font-weight:600;cursor:pointer;color:var(--text);}
+.bsav{flex:2;padding:13px;border:none;border-radius:14px;background:var(--accent);color:var(--bg);font-family:inherit;font-size:14px;font-weight:800;cursor:pointer;}
+.bsav.neg{background:var(--red);color:#fff;}
+
+/* SHARE */
+.share-overlay{position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:400;display:none;align-items:flex-end;}
+.share-overlay.open{display:flex;}
+.share-panel{background:var(--card-bg);width:100%;border-radius:24px 24px 0 0;padding:20px 16px 40px;animation:sup .25s ease;max-height:85vh;overflow-y:auto;}
+.share-panel h3{font-size:16px;font-weight:700;text-align:center;margin-bottom:6px;color:var(--text);}
+.share-subtitle{font-size:12px;color:var(--muted);text-align:center;margin-bottom:14px;}
+.share-canvas-wrap{overflow-x:auto;border-radius:12px;margin-bottom:16px;background:var(--stat-bg);padding:10px;}
+.share-action-btn{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--stat-bg);border:1px solid var(--border);border-radius:16px;cursor:pointer;color:var(--text);font-family:inherit;font-size:14px;font-weight:600;width:100%;margin-bottom:8px;}
+.share-close{width:100%;padding:13px;border:none;border-radius:14px;background:var(--stat-bg);color:var(--muted);font-family:inherit;font-size:14px;font-weight:600;cursor:pointer;}
+.sab-icon{font-size:22px;}
+.sab-title{font-size:13px;font-weight:700;color:var(--text);}
+.sab-sub{font-size:11px;color:var(--muted);margin-top:2px;}
+
+.copied-toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:var(--accent);color:var(--bg);padding:10px 22px;border-radius:30px;font-size:13px;font-weight:700;z-index:999;opacity:0;pointer-events:none;transition:opacity .3s;white-space:nowrap;}
+.copied-toast.show{opacity:1;}
+
+/* EDIT HABIT MODAL */
+.edit-overlay{position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:400;display:none;align-items:flex-end;}
+.edit-overlay.open{display:flex;}
+</style>
+</head>
+<body>
+<div style="display:flex;flex-direction:row;flex:1;overflow:hidden;min-height:0;">
+
+<!-- SIDE NAV -->
+<div class="side-nav">
+  <div class="nav-item active" id="nav-monthly" onclick="scrollToPage('monthly')"><div class="nav-icon">📅</div>Monthly</div>
+  <div class="nav-item" id="nav-weekly" onclick="scrollToPage('weekly')"><div class="nav-icon">📆</div>Weekly</div>
+  <div class="nav-item" id="nav-charts" onclick="scrollToPage('charts')"><div class="nav-icon">📊</div>Charts</div>
+  <div class="nav-item" id="nav-progress" onclick="scrollToPage('progress')"><div class="nav-icon">🏆</div>Progress</div>
+</div>
+
+<div class="pages">
+
+  <!-- MONTHLY -->
+  <div class="page" id="page-monthly">
+    <div class="top-bar" style="position:sticky;top:0;z-index:50;">
+      <div class="top-bar-title">📅 Monthly</div>
+      <div style="display:flex;gap:8px;">
+        <button class="icon-btn" onclick="openShare()">📤</button>
+        <button class="icon-btn" onclick="openTheme()">🎨</button>
+        <button class="icon-btn" onclick="openSettings()">⚙️</button>
+      </div>
+    </div>
+    <div class="monthly-stats-bar">
+      <div class="mstats-row">
+        <div class="mstat"><div class="mstat-val" id="mPct">0%</div><div class="mstat-lbl">Progress</div></div>
+        <div class="mstat"><div class="mstat-val" id="mDone">0</div><div class="mstat-lbl">Completed</div></div>
+        <div class="mstat"><div class="mstat-val" id="mHabits">0</div><div class="mstat-lbl">Habits</div></div>
+      </div>
+      <div class="prog-row">
+        <div class="prog-bg"><div class="prog-fill" id="mProgFill" style="width:0%"></div></div>
+        <div class="prog-pct" id="mProgPct">0%</div>
+      </div>
+    </div>
+    <div class="month-tabs-wrap" id="monthTabs"></div>
+    <div style="display:flex;align-items:center;justify-content:space-between;padding:10px 14px;background:var(--bg);">
+      <button class="wnav-btn" onclick="chMonth(-1)">‹</button>
+      <span style="font-size:15px;font-weight:700;" id="monthLabel"></span>
+      <button class="wnav-btn" onclick="chMonth(1)">›</button>
+    </div>
+    <div class="table-outer"><table id="mainTable"></table></div>
+    <div class="add-btn-bar"><button onclick="openModal()">+ Add New Habit</button></div>
+    <div style="height:20px;"></div>
+  </div>
+
+  <!-- WEEKLY -->
+  <div class="page" id="page-weekly">
+    <div class="top-bar">
+      <div class="top-bar-title">📆 Weekly</div>
+      <div style="display:flex;gap:8px;">
+        <button class="icon-btn" onclick="openShare()">📤</button>
+        <button class="icon-btn" onclick="openTheme()">🎨</button>
+        <button class="icon-btn" onclick="openSettings()">⚙️</button>
+      </div>
+    </div>
+    <div class="weekly-inner">
+      <div class="week-nav-bar">
+        <button class="wnav-btn" onclick="chWeek(-1)">‹</button>
+        <div class="week-label-txt" id="weekLabel"></div>
+        <button class="wnav-btn" onclick="chWeek(1)">›</button>
+      </div>
+      <div id="dayCards"></div>
+    </div>
+  </div>
+
+  <!-- CHARTS -->
+  <div class="page" id="page-charts">
+    <div class="top-bar">
+      <div class="top-bar-title">📊 Charts</div>
+      <div style="display:flex;gap:8px;">
+        <button class="icon-btn" onclick="openTheme()">🎨</button>
+        <button class="icon-btn" onclick="openSettings()">⚙️</button>
+      </div>
+    </div>
+    <div class="charts-inner">
+      <div class="stats-grid" id="statsGrid"></div>
+      <div class="chart-card">
+        <div class="chart-card-title">Each Habit — This Month</div>
+        <div class="hb-rows" id="habitBars"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROGRESS -->
+  <div class="page" id="page-progress">
+    <div class="top-bar">
+      <div class="top-bar-title">🏆 Progress</div>
+      <div style="display:flex;gap:8px;">
+        <button class="icon-btn" onclick="openTheme()">🎨</button>
+        <button class="icon-btn" onclick="openSettings()">⚙️</button>
+      </div>
+    </div>
+    <div class="progress-inner" id="progressInner"></div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="page" id="page-footer" style="flex-shrink:0;">
+    <div style="background:var(--bg);border-top:2px solid var(--accent-dim);padding:48px 24px 56px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;">
+      <div style="display:flex;align-items:center;gap:12px;width:100%;max-width:280px;">
+        <div style="flex:1;height:1px;background:var(--border);"></div>
+        <span style="font-size:9px;font-weight:700;color:var(--muted);letter-spacing:2px;text-transform:uppercase;">Developer</span>
+        <div style="flex:1;height:1px;background:var(--border);"></div>
+      </div>
+      <div style="font-size:20px;font-weight:900;color:var(--text);letter-spacing:1px;">MOHAMED HALAWA</div>
+      <a href="https://www.instagram.com/mohamed_hany_halawa?igsh=NDB1OHpodnp6MGNj" target="_blank" rel="noopener"
+        style="display:inline-flex;align-items:center;gap:8px;text-decoration:none;padding:10px 20px;border:1px solid var(--border);border-radius:14px;background:var(--card-bg);transition:all .2s;"
+        onmouseover="this.style.borderColor='var(--accent)';this.style.background='var(--accent-dim)'"
+        onmouseout="this.style.borderColor='var(--border)';this.style.background='var(--card-bg)'">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--muted)"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        <span style="font-size:12px;font-weight:700;color:var(--muted);">@mohamed_hany_halawa</span>
+      </a>
+      <div style="margin-top:8px;padding-top:16px;border-top:1px solid var(--border);width:100%;max-width:280px;">
+     <div style="font-size:12px;font-weight:700;color:var(--text);">© 2026 HabitLog</div>
+        <div style="font-size:10px;color:var(--muted);margin-top:4px;">All rights reserved</div>
+      </div>
+    </div>
+    <!-- Spacer so footer always scrolls into view on any screen size -->
+    <div style="background:var(--bg);height:40vh;min-height:200px;"></div>
+  </div>
+
+</div>
+</div>
+
+<!-- THEME PANEL -->
+<div class="t-overlay" id="tOverlay">
+  <div class="t-panel">
+    <h3>🎨 Customize</h3>
+    <div class="t-tabs">
+      <button class="t-tab active" onclick="switchThemeTab('themes',this)">Themes</button>
+      <button class="t-tab" onclick="switchThemeTab('colors',this)">Colors</button>
+    </div>
+
+    <!-- THEMES TAB -->
+    <div class="t-section active" id="tab-themes">
+      <div class="t-lbl" style="margin-top:0">Quick Themes</div>
+      <div class="presets" id="presetsWrap"></div>
+    </div>
+
+    <!-- COLORS TAB -->
+    <div class="t-section" id="tab-colors">
+      <div class="t-lbl" style="margin-top:0">Which color to change?</div>
+      <div class="color-target-row" id="colorTargets"></div>
+      <div class="t-lbl">Quick Swatches</div>
+      <div class="color-swatches" id="quickSwatches"></div>
+      <!-- Sliders - Hue fixed, Sat+Light update with color -->
+      <div class="slider-wrap" style="margin-top:14px;">
+        <div class="slider-label">Hue</div>
+        <input type="range" class="color-slider" id="slHue" min="0" max="359" value="120"
+          style="background:linear-gradient(to right,hsl(0,80%,50%),hsl(30,80%,50%),hsl(60,80%,50%),hsl(90,80%,50%),hsl(120,80%,50%),hsl(150,80%,50%),hsl(180,80%,50%),hsl(210,80%,50%),hsl(240,80%,50%),hsl(270,80%,50%),hsl(300,80%,50%),hsl(330,80%,50%),hsl(360,80%,50%))"
+          oninput="updateSliders()">
+      </div>
+      <div class="slider-wrap">
+        <div class="slider-label">Saturation</div>
+        <input type="range" class="color-slider" id="slSat" min="0" max="100" value="70" oninput="updateSliders()">
+      </div>
+      <div class="slider-wrap">
+        <div class="slider-label">Lightness</div>
+        <input type="range" class="color-slider" id="slLight" min="5" max="95" value="50" oninput="updateSliders()">
+      </div>
+      <div class="cpicker-preview-row">
+        <div class="cpicker-preview" id="cpSlPreview"></div>
+        <input class="cpicker-hex" id="cpSlHex" maxlength="7" placeholder="#ffffff">
+        <button class="cpicker-apply" onclick="applyPickerColor()">Apply</button>
+      </div>
+    </div>
+
+    <button class="t-close" onclick="closeTheme()">Done ✓</button>
+  </div>
+</div>
+
+<!-- SETTINGS POPUP -->
+<div class="t-overlay" id="settingsOverlay">
+  <div class="t-panel">
+    <h3>⚙️ Settings</h3>
+    <div class="settings-section-lbl" style="margin-bottom:8px;">Habits</div>
+    <div class="habit-settings-card" id="habitSettingsList"></div>
+    <button class="t-close" style="margin-top:16px;" onclick="closeSettings()">Done ✓</button>
+  </div>
+</div>
+
+<!-- DELETE MODAL -->
+<div class="m-overlay" id="delOverlay">
+  <div class="modal" style="text-align:center;">
+    <div style="font-size:40px;margin-bottom:10px;">🗑️</div>
+    <h3 style="margin-bottom:6px;">Delete Habit?</h3>
+    <p style="font-size:13px;color:var(--muted);margin-bottom:20px;" id="delHabitName"></p>
+    <div class="modal-btns">
+      <button class="bcnl" onclick="closeDelModal()">Cancel</button>
+      <button style="flex:2;padding:13px;border:none;border-radius:14px;background:var(--red);color:#fff;font-family:inherit;font-size:14px;font-weight:800;cursor:pointer;" onclick="confirmDel()">Delete ✕</button>
+    </div>
+  </div>
+</div>
+
+<!-- ADD / EDIT HABIT MODAL -->
+<div class="m-overlay" id="mOverlay">
+  <div class="modal">
+    <h3 id="modalTitle">New Habit 🎯</h3>
+    <div class="type-toggle">
+      <button class="type-btn active-pos" id="typeBtnPos" onclick="setHabType('positive')">✅ Positive</button>
+      <button class="type-btn" id="typeBtnNeg" onclick="setHabType('negative')">❌ Negative</button>
+      <button class="type-btn" id="typeBtnGrp" onclick="setHabType('group')">📋 Group</button>
+    </div>
+    <input type="text" id="hinput" placeholder="Habit name..." maxlength="30">
+    <div class="epicker" id="epicker"></div>
+    <button class="ep-keyboard" onclick="openEmojiKeyboard()">⌨️ Choose from keyboard</button>
+    <input type="text" id="emojiDirect" placeholder="Paste or type emoji here..." maxlength="4" style="display:none;text-align:center;font-size:24px;letter-spacing:6px;" oninput="pickDirectEmoji(this.value)">
+    <div class="sub-editor" id="subEditor" style="display:none;">
+      <div class="sub-editor-title">Sub-items</div>
+      <div id="subList"></div>
+      <button class="sub-add-btn" onclick="addSubItem()">+ Add item</button>
+    </div>
+    <div class="modal-btns">
+      <button class="bcnl" onclick="closeModal()">Cancel</button>
+      <button class="bsav" id="saveBtn" onclick="saveHabit()">Save ✓</button>
+    </div>
+  </div>
+</div>
+
+<!-- SHARE OVERLAY -->
+<div class="share-overlay" id="shareOverlay">
+  <div class="share-panel">
+    <h3>📤 Share Progress</h3>
+    <div class="share-subtitle">Habit table — <span id="shareMonthLabel"></span></div>
+    <div class="share-canvas-wrap">
+      <canvas id="shareCanvas" style="display:block;border-radius:8px;max-width:100%;"></canvas>
+    </div>
+    <button class="share-action-btn" onclick="shareImage()">
+      <span class="sab-icon">📤</span>
+      <div><div class="sab-title">Share Image</div><div class="sab-sub">WhatsApp, Telegram…</div></div>
+    </button>
+    <button class="share-action-btn" onclick="fallbackDownload(document.getElementById('shareCanvas').toDataURL('image/png'))">
+      <span class="sab-icon">⬇️</span>
+      <div><div class="sab-title">Save to Device</div><div class="sab-sub">Download PNG</div></div>
+    </button>
+    <button class="share-close" onclick="closeShare()">Close</button>
+  </div>
+</div>
+
+<div class="copied-toast" id="copiedToast">✓ Done!</div>
+
+<script>
+// ===== CONSTANTS =====
+const MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const MS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const DN=['Su','Mo','Tu','We','Th','Fr','Sa'];
+const DFULL=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+
+// Emoji list (no duplicates)
+const EM=['🕌','🙏','💪','📚','🏃','🧘','💧','🍎','😴','✍️','🎯','🧹','💊','🚫','🎸','🌅','🏋️','🥗','🧠','❤️','🌿','⚡','🚶','📖','☀️','🌙','🛌','🍵','🥤','🎵','💻','🏊','🚴','🧪','🌍','✨','🦁','🐉','🎨','🏆'];
+
+const COLOR_TARGETS=[
+  {id:'--accent',label:'Accent'},
+  {id:'--bg',label:'Background'},
+  {id:'--surface',label:'Card'},
+  {id:'--surface2',label:'Header'},
+  {id:'--text',label:'Text'},
+  {id:'--muted',label:'Muted'},
+  {id:'--border',label:'Border'},
+  {id:'--red',label:'Negative'},
+];
+
+const QUICK_SWATCHES=[
+  '#7ed957','#22c55e','#14b8a6','#06b6d4','#3b82f6','#6366f1',
+  '#8b5cf6','#a855f7','#ec4899','#f43f5e','#f97316','#eab308',
+  '#84cc16','#10b981','#0ea5e9','#ffffff','#94a3b8','#64748b',
+  '#1e293b','#0f172a','#111418','#000000',
+];
+
+const THEMES=[
+  {name:'Dark',    dot:'#7ed957', v:{'--bg':'#111418','--surface':'#1a1f26','--surface2':'#222831','--accent':'#7ed957','--accent-dim':'rgba(126,217,87,0.15)','--text':'#f0f0f0','--muted':'#7a8a9a','--border':'#2a3040'}},
+  {name:'Amoled',  dot:'#22c55e', v:{'--bg':'#000000','--surface':'#0d0d0d','--surface2':'#141414','--accent':'#22c55e','--accent-dim':'rgba(34,197,94,0.15)','--text':'#ffffff','--muted':'#555','--border':'#1f1f1f'}},
+  {name:'Clean',   dot:'#3b82f6', v:{'--bg':'#f1f5f9','--surface':'#ffffff','--surface2':'#f8fafc','--accent':'#3b82f6','--accent-dim':'rgba(59,130,246,0.12)','--text':'#0f172a','--muted':'#64748b','--border':'#e2e8f0'}},
+  {name:'Ocean',   dot:'#06b6d4', v:{'--bg':'#0c1a2e','--surface':'#112240','--surface2':'#1a3050','--accent':'#06b6d4','--accent-dim':'rgba(6,182,212,0.15)','--text':'#e2f0ff','--muted':'#5a8ab0','--border':'#1e3a5a'}},
+  {name:'Sunset',  dot:'#f97316', v:{'--bg':'#1a0a00','--surface':'#2a1500','--surface2':'#3a1f00','--accent':'#f97316','--accent-dim':'rgba(249,115,22,0.15)','--text':'#fff0e0','--muted':'#a06030','--border':'#3a2a10'}},
+  {name:'Purple',  dot:'#a855f7', v:{'--bg':'#0d0a1a','--surface':'#160f2a','--surface2':'#1f1540','--accent':'#a855f7','--accent-dim':'rgba(168,85,247,0.15)','--text':'#f0e8ff','--muted':'#7a5a9a','--border':'#2a1f40'}},
+  {name:'Rose',    dot:'#fb7185', v:{'--bg':'#180a10','--surface':'#261020','--surface2':'#361828','--accent':'#fb7185','--accent-dim':'rgba(251,113,133,0.15)','--text':'#ffe4e8','--muted':'#9a5a6a','--border':'#3a1828'}},
+  {name:'Teal',    dot:'#14b8a6', v:{'--bg':'#051a18','--surface':'#0d2e2a','--surface2':'#144038','--accent':'#14b8a6','--accent-dim':'rgba(20,184,166,0.15)','--text':'#e0fdf9','--muted':'#4a8a80','--border':'#1a4040'}},
+  {name:'Gold',    dot:'#eab308', v:{'--bg':'#141000','--surface':'#221c00','--surface2':'#302800','--accent':'#eab308','--accent-dim':'rgba(234,179,8,0.15)','--text':'#fffce0','--muted':'#907a20','--border':'#302800'}},
+  {name:'Indigo',  dot:'#6366f1', v:{'--bg':'#0f0e1a','--surface':'#18182e','--surface2':'#22223e','--accent':'#6366f1','--accent-dim':'rgba(99,102,241,0.15)','--text':'#e8e8ff','--muted':'#6a6a9a','--border':'#2a2a4a'}},
+  {name:'Slate',   dot:'#94a3b8', v:{'--bg':'#0f172a','--surface':'#1e293b','--surface2':'#334155','--accent':'#94a3b8','--accent-dim':'rgba(148,163,184,0.15)','--text':'#f1f5f9','--muted':'#64748b','--border':'#334155'}},
+  {name:'Mint',    dot:'#84cc16', v:{'--bg':'#0a1200','--surface':'#131f00','--surface2':'#1c2e00','--accent':'#84cc16','--accent-dim':'rgba(132,204,22,0.15)','--text':'#f0ffe0','--muted':'#608030','--border':'#253a00'}},
+  {name:'Crimson', dot:'#f43f5e', v:{'--bg':'#1a0008','--surface':'#280010','--surface2':'#380018','--accent':'#f43f5e','--accent-dim':'rgba(244,63,94,0.15)','--text':'#ffe0e8','--muted':'#9a4050','--border':'#3a1020'}},
+  {name:'Sky',     dot:'#0ea5e9', v:{'--bg':'#000d1a','--surface':'#001528','--surface2':'#002038','--accent':'#0ea5e9','--accent-dim':'rgba(14,165,233,0.15)','--text':'#e0f4ff','--muted':'#3a7a9a','--border':'#003050'}},
+  {name:'Warm',    dot:'#fb923c', v:{'--bg':'#fdf8f6','--surface':'#fff8f5','--surface2':'#fef3ed','--accent':'#fb923c','--accent-dim':'rgba(251,146,60,0.12)','--text':'#292524','--muted':'#78716c','--border':'#e7e5e4'}},
+  // 10 New Themes
+  {name:'Neon',    dot:'#39ff14', v:{'--bg':'#050505','--surface':'#0d0d0d','--surface2':'#141414','--accent':'#39ff14','--accent-dim':'rgba(57,255,20,0.15)','--text':'#e0ffe0','--muted':'#3a6a30','--border':'#1a2a1a'}},
+  {name:'Sakura',  dot:'#ffb7c5', v:{'--bg':'#1a0a10','--surface':'#2a1020','--surface2':'#3a1830','--accent':'#ffb7c5','--accent-dim':'rgba(255,183,197,0.15)','--text':'#fff0f4','--muted':'#9a6070','--border':'#3a1828'}},
+  {name:'Cyber',   dot:'#00fff5', v:{'--bg':'#000510','--surface':'#000d1f','--surface2':'#001530','--accent':'#00fff5','--accent-dim':'rgba(0,255,245,0.12)','--text':'#e0ffff','--muted':'#2a7a7a','--border':'#002040'}},
+  {name:'Forest',  dot:'#4ade80', v:{'--bg':'#071a0c','--surface':'#0d2e14','--surface2':'#14401e','--accent':'#4ade80','--accent-dim':'rgba(74,222,128,0.15)','--text':'#e8ffee','--muted':'#3a7a50','--border':'#1a4028'}},
+  {name:'Lava',    dot:'#ff4500', v:{'--bg':'#120000','--surface':'#1f0000','--surface2':'#2e0000','--accent':'#ff4500','--accent-dim':'rgba(255,69,0,0.15)','--text':'#fff5f0','--muted':'#8a3020','--border':'#3a1008'}},
+  {name:'Galaxy',  dot:'#c084fc', v:{'--bg':'#05010f','--surface':'#0f0520','--surface2':'#180a30','--accent':'#c084fc','--accent-dim':'rgba(192,132,252,0.15)','--text':'#f0e8ff','--muted':'#6040a0','--border':'#201040'}},
+  {name:'Amber',   dot:'#fbbf24', v:{'--bg':'#100800','--surface':'#1e1000','--surface2':'#2c1800','--accent':'#fbbf24','--accent-dim':'rgba(251,191,36,0.15)','--text':'#fffbf0','--muted':'#9a7020','--border':'#2e2000'}},
+  {name:'Ice',     dot:'#bae6fd', v:{'--bg':'#f0f9ff','--surface':'#ffffff','--surface2':'#e0f2fe','--accent':'#0369a1','--accent-dim':'rgba(3,105,161,0.10)','--text':'#0c4a6e','--muted':'#4a9abf','--border':'#bae6fd'}},
+  {name:'Dusk',    dot:'#f472b6', v:{'--bg':'#0f0520','--surface':'#1a0a35','--surface2':'#25104a','--accent':'#f472b6','--accent-dim':'rgba(244,114,182,0.15)','--text':'#fce7f3','--muted':'#8a4070','--border':'#301060'}},
+  {name:'Matrix',  dot:'#00ff41', v:{'--bg':'#000300','--surface':'#000a00','--surface2':'#001000','--accent':'#00ff41','--accent-dim':'rgba(0,255,65,0.12)','--text':'#ccffcc','--muted':'#1a7a1a','--border':'#003300'}},
+];
+
+// ===== STATE =====
+let habits=JSON.parse(localStorage.getItem('hgt_h')||'[]');
+let checks=JSON.parse(localStorage.getItem('hgt_c')||'{}');
+let collapsedGroups=JSON.parse(localStorage.getItem('hgt_cg')||'{}');
+let selEm='💪';
+let selHabType='positive';
+let subItems=[];
+let editingHabId=null;
+const now=new Date();
+let vy=now.getFullYear(),vm=now.getMonth();
+let weekOffset=0;
+let curPage='monthly';
+let curTheme=parseInt(localStorage.getItem('hgt_theme')||'0');
+
+// Color picker state
+let curColorTarget='--accent';
+let cpPickedHex='#7ed957';
+
+function sv(){
+  localStorage.setItem('hgt_h',JSON.stringify(habits));
+  localStorage.setItem('hgt_c',JSON.stringify(checks));
+  localStorage.setItem('hgt_cg',JSON.stringify(collapsedGroups));
+}
+function k(id,y,m,d){return`${id}_${y}_${m}_${d}`;}
+function daysIn(y,m){return new Date(y,m+1,0).getDate();}
+
+function toggle(id,y,m,d){checks[k(id,y,m,d)]=!checks[k(id,y,m,d)];sv();renderAll();}
+function toggleSub(gid,si,y,m,d){const key=`${gid}_sub${si}_${y}_${m}_${d}`;checks[key]=!checks[key];sv();renderAll();}
+function toggleCollapse(id){collapsedGroups[id]=!collapsedGroups[id];sv();renderAll();}
+
+// STREAK: for negative = consecutive past days NOT checked (clean). For positive/group = consecutive days done.
+function streak(id){
+  const hab=habits.find(h=>h.id===id);
+  if(!hab)return 0;
+  let s=0;
+  const start=new Date(now);
+
+  if(hab.type==='negative'){
+    // Find the earliest day this habit has ANY data (a check recorded)
+    // Streak = consecutive days going back where it was NOT checked
+    // But cap at the number of days since earliest recorded check OR habit creation
+    // Simple fix: only count days where a check EXISTS in checks object going forward
+    // i.e. streak resets to 0 if never checked = no streak (not infinite)
+    // We look backwards - if we never find a checked day, streak = days since habit added
+    // Use hab.since if exists, else start of this month
+    const sinceTs=hab.since||new Date(now.getFullYear(),now.getMonth(),1).getTime();
+    const sinceDate=new Date(sinceTs);
+    start.setDate(start.getDate()-1); // start from yesterday
+    for(let i=0;i<730;i++){
+      if(start<sinceDate) break; // don't go before habit creation
+      const y=start.getFullYear(),m=start.getMonth(),day=start.getDate();
+      const wasChecked=!!checks[k(id,y,m,day)];
+      if(!wasChecked) s++; // clean day
+      else break; // slipped - streak ends
+      start.setDate(start.getDate()-1);
+    }
+  } else if(hab.type==='group'){
+    for(let i=0;i<730;i++){
+      const y=start.getFullYear(),m=start.getMonth(),day=start.getDate();
+      const good=(hab.subs||[]).some((_,si)=>checks[`${id}_sub${si}_${y}_${m}_${day}`]);
+      if(good)s++; else break;
+      start.setDate(start.getDate()-1);
+    }
+  } else {
+    for(let i=0;i<730;i++){
+      const y=start.getFullYear(),m=start.getMonth(),day=start.getDate();
+      if(!!checks[k(id,y,m,day)])s++; else break;
+      start.setDate(start.getDate()-1);
+    }
+  }
+  return s;
+}
+
+function isHabDone(hab,y,m,d){
+  if(hab.type==='group') return (hab.subs||[]).some((_,i)=>checks[`${hab.id}_sub${i}_${y}_${m}_${d}`]);
+  if(hab.type==='negative') return !checks[k(hab.id,y,m,d)];
+  return !!checks[k(hab.id,y,m,d)];
+}
+function groupSubDone(hab,y,m,d){
+  return (hab.subs||[]).filter((_,i)=>checks[`${hab.id}_sub${i}_${y}_${m}_${d}`]).length;
+}
+function monthStats(id,y,m){
+  const hab=habits.find(h=>h.id===id);
+  if(!hab)return{done:0,lim:0,pct:0};
+  const days=daysIn(y,m),isCur=y===now.getFullYear()&&m===now.getMonth();
+  // For negative habits: only count days that have actually passed (same as positive)
+  const lim=isCur?now.getDate():days;
+  let done=0;for(let d=1;d<=lim;d++) if(isHabDone(hab,y,m,d)) done++;
+  return{done,lim,pct:lim>0?Math.round(done/lim*100):0};
+}
+function calcOverallProgress(y,m){
+  const isCur=y===now.getFullYear()&&m===now.getMonth();
+  const lim=isCur?now.getDate():daysIn(y,m);
+  let totalDone=0,totalPoss=habits.length*lim;
+  habits.forEach(h=>{for(let d=1;d<=lim;d++) if(isHabDone(h,y,m,d)) totalDone++;});
+  return{totalDone,totalPoss,pct:totalPoss>0?Math.round(totalDone/totalPoss*100):0};
+}
+
+// ===== THEME =====
+function hexToRgb(hex){
+  hex=hex.replace('#','');
+  if(hex.length===3)hex=hex[0]+hex[0]+hex[1]+hex[1]+hex[2]+hex[2];
+  const r=parseInt(hex.slice(0,2),16),g=parseInt(hex.slice(2,4),16),b=parseInt(hex.slice(4,6),16);
+  return isNaN(r)?'126,217,87':`${r},${g},${b}`;
+}
+function applyVar(key,val){
+  document.documentElement.style.setProperty(key,val);
+  if(key==='--accent'){
+    document.documentElement.style.setProperty('--accent-dim',`rgba(${hexToRgb(val)},0.15)`);
+  }
+  if(key==='--surface'){
+    document.documentElement.style.setProperty('--surface2',val);
+    document.documentElement.style.setProperty('--card-bg',val);
+    document.documentElement.style.setProperty('--nav-bg',val);
+    document.documentElement.style.setProperty('--input-bg',val);
+  }
+  if(key==='--surface2'){
+    document.documentElement.style.setProperty('--header-bg',val);
+    document.documentElement.style.setProperty('--stat-bg',val);
+  }
+}
+function applyTheme(i){
+  curTheme=i;
+  const v=THEMES[i].v;
+  Object.entries(v).forEach(([k,val])=>applyVar(k,val));
+  renderPresets();
+  localStorage.setItem('hgt_theme',i);
+  localStorage.removeItem('hgt_custom');
+}
+function saveCustom(){
+  const vars={};
+  COLOR_TARGETS.forEach(ct=>{
+    vars[ct.id]=getComputedStyle(document.documentElement).getPropertyValue(ct.id).trim();
+  });
+  localStorage.setItem('hgt_custom',JSON.stringify(vars));
+  localStorage.setItem('hgt_theme','-1');
+  curTheme=-1;
+}
+function loadTheme(){
+  const saved=localStorage.getItem('hgt_theme');
+  if(saved==='-1'){
+    const c=JSON.parse(localStorage.getItem('hgt_custom')||'null');
+    if(c){Object.entries(c).forEach(([k,v])=>applyVar(k,v));curTheme=-1;renderPresets();}
+    else applyTheme(0);
+  }else applyTheme(saved?parseInt(saved):0);
+}
+function renderPresets(){
+  document.getElementById('presetsWrap').innerHTML=THEMES.map((t,i)=>
+    `<div class="preset ${i===curTheme?'active':''}" onclick="applyTheme(${i})">
+      <div class="preset-dot" style="background:${t.dot}"></div>
+      <div class="preset-name">${t.name}</div>
+    </div>`
+  ).join('');
+}
+
+// ===== THEME PANEL TABS =====
+function switchThemeTab(id,btn){
+  document.querySelectorAll('.t-tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.t-section').forEach(s=>s.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('tab-'+id).classList.add('active');
+}
+function openTheme(){
+  renderPresets();
+  renderColorTargets();
+  renderQuickSwatches();
+  syncPickerToCurrentColor();
+  document.getElementById('tOverlay').classList.add('open');
+}
+function closeTheme(){document.getElementById('tOverlay').classList.remove('open');}
+document.getElementById('tOverlay').addEventListener('click',e=>{if(e.target===document.getElementById('tOverlay'))closeTheme();});
+
+function openSettings(){
+  renderSettings();
+  document.getElementById('settingsOverlay').classList.add('open');
+}
+function closeSettings(){document.getElementById('settingsOverlay').classList.remove('open');}
+document.getElementById('settingsOverlay').addEventListener('click',e=>{
+  if(e.target===document.getElementById('settingsOverlay'))closeSettings();
+});
+
+
+
+function renderColorTargets(){
+  const el=document.getElementById('colorTargets');
+  el.innerHTML=COLOR_TARGETS.map(ct=>{
+    const curVal=getComputedStyle(document.documentElement).getPropertyValue(ct.id).trim();
+    return`<button class="color-target ${ct.id===curColorTarget?'active':''}" onclick="selectColorTarget('${ct.id}',this)">
+      <span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:${curVal};margin-right:5px;border:1px solid rgba(255,255,255,.2)"></span>${ct.label}
+    </button>`;
+  }).join('');
+}
+function selectColorTarget(id,btn){
+  curColorTarget=id;
+  document.querySelectorAll('.color-target').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  renderQuickSwatches();
+  syncPickerToCurrentColor();
+}
+
+function renderQuickSwatches(){
+  const curVal=getComputedStyle(document.documentElement).getPropertyValue(curColorTarget).trim();
+  document.getElementById('quickSwatches').innerHTML=QUICK_SWATCHES.map(c=>
+    `<div class="cswatch ${c===curVal?'sel':''}" style="background:${c};${c==='#ffffff'?'border:1px solid #888':''}" onclick="applyQuickSwatch('${c}')"></div>`
+  ).join('');
+}
+function applyQuickSwatch(hex){
+  cpPickedHex=hex;
+  applyVar(curColorTarget,hex);
+  saveCustom();
+  renderColorTargets();
+  renderQuickSwatches();
+  renderPresets();
+  syncPickerToCurrentColor();
+}
+
+// ===== COLOR PICKER =====
+// hslToHex must be defined first before COLOR_GRID_PALETTE uses it
+function hslToHex(h,s,l){
+  h=((h%360)+360)%360;
+  const a=s*Math.min(l,1-l);
+  const f=n=>{const k=(n+h/30)%12;const c=l-a*Math.max(Math.min(k-3,9-k,1),-1);return Math.round(255*c).toString(16).padStart(2,'0');};
+  return`#${f(0)}${f(8)}${f(4)}`;
+}
+
+function hexToHsl(hex){
+  hex=hex.replace('#','');
+  if(hex.length===3)hex=hex[0]+hex[0]+hex[1]+hex[1]+hex[2]+hex[2];
+  const r=parseInt(hex.slice(0,2),16)/255,g=parseInt(hex.slice(2,4),16)/255,b=parseInt(hex.slice(4,6),16)/255;
+  const max=Math.max(r,g,b),min=Math.min(r,g,b);let h,s,l=(max+min)/2;
+  if(max===min){h=s=0;}else{const d=max-min;s=l>0.5?d/(2-max-min):d/(max+min);
+    switch(max){case r:h=(g-b)/d+(g<b?6:0);break;case g:h=(b-r)/d+2;break;case b:h=(r-g)/d+4;break;}h/=6;}
+  return{h:h*360,s,l};
+}
+
+// Color grid colors - rich palette grid
+// (kept as empty - grid removed, sliders only now)
+
+let cpPickerType='sliders';
+
+function syncPickerToCurrentColor(){
+  const cur=getComputedStyle(document.documentElement).getPropertyValue(curColorTarget).trim()||'#7ed957';
+  cpPickedHex=cur;
+  document.getElementById('cpSlHex').value=cur;
+  document.getElementById('cpSlPreview').style.background=cur;
+  const hsl=hexToHsl(cur);
+  if(hsl){
+    const h=Math.round(hsl.h),s=Math.round(hsl.s*100),l=Math.round(hsl.l*100);
+    document.getElementById('slHue').value=h;
+    document.getElementById('slSat').value=s;
+    document.getElementById('slLight').value=l;
+    // Update Sat+Light gradients to match current hue
+    document.getElementById('slSat').style.background=
+      `linear-gradient(to right,hsl(${h},0%,${l}%),hsl(${h},100%,${l}%))`;
+    document.getElementById('slLight').style.background=
+      `linear-gradient(to right,#000,hsl(${h},${s}%,50%),#fff)`;
+  }
+}
+
+function updateSliders(){
+  const h=parseInt(document.getElementById('slHue').value);
+  const s=parseInt(document.getElementById('slSat').value)/100;
+  const l=parseInt(document.getElementById('slLight').value)/100;
+  const hex=hslToHex(h,s,l);
+  cpPickedHex=hex;
+  document.getElementById('cpSlHex').value=hex;
+  document.getElementById('cpSlPreview').style.background=hex;
+  // Only Sat and Light sliders update dynamically - Hue stays fixed rainbow
+  document.getElementById('slSat').style.background=
+    `linear-gradient(to right,hsl(${h},0%,${Math.round(l*100)}%),hsl(${h},100%,${Math.round(l*100)}%))`;
+  document.getElementById('slLight').style.background=
+    `linear-gradient(to right,#000,hsl(${h},${Math.round(s*100)}%,50%),#fff)`;
+}
+
+function applyPickerColor(){
+  const hex=document.getElementById('cpSlHex').value.trim();
+  if(!/^#[0-9a-fA-F]{6}$/.test(hex))return;
+  cpPickedHex=hex;
+  applyVar(curColorTarget,hex);
+  saveCustom();
+  renderColorTargets();
+  renderQuickSwatches();
+  renderPresets();
+  syncPickerToCurrentColor();
+}
+
+document.addEventListener('DOMContentLoaded',()=>{
+  const sh=document.getElementById('cpSlHex');
+  if(sh)sh.addEventListener('input',function(){
+    if(/^#[0-9a-fA-F]{6}$/.test(this.value)){
+      document.getElementById('cpSlPreview').style.background=this.value;
+      cpPickedHex=this.value;
+    }
+  });
+});
+
+
+// ===== PAGE NAV =====
+function goPage(p){
+  document.querySelectorAll('.nav-item').forEach(el=>el.classList.remove('active'));
+  document.getElementById('nav-'+p).classList.add('active');curPage=p;
+}
+function scrollToPage(p){
+  goPage(p);
+  if(p==='monthly')renderMonthly();
+  else if(p==='weekly')renderWeekly();
+  else if(p==='charts')renderCharts();
+  else if(p==='progress')renderProgress();
+  else if(p==='settings')renderSettings();
+  const el=document.getElementById('page-'+p);
+  if(el)el.scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+// ===== MONTHLY =====
+function renderMonthly(){
+  const y=vy,m=vm,days=daysIn(y,m);
+  const isCur=y===now.getFullYear()&&m===now.getMonth();
+  const td=now.getDate(),lim=isCur?td:days;
+  document.getElementById('monthLabel').textContent=MN[m]+' '+y;
+  const tabs=document.getElementById('monthTabs');
+  tabs.innerHTML=MS.map((s,i)=>`<div class="mtab ${i===m?'active':''}" onclick="goMonth(${i})">${s}</div>`).join('');
+  setTimeout(()=>{const a=tabs.querySelector('.active');if(a)a.scrollIntoView({inline:'center',block:'nearest'});},50);
+  const ov=calcOverallProgress(y,m);
+  document.getElementById('mPct').textContent=ov.pct+'%';
+  document.getElementById('mDone').textContent=ov.totalDone;
+  document.getElementById('mHabits').textContent=habits.length;
+  document.getElementById('mProgFill').style.width=ov.pct+'%';
+  document.getElementById('mProgPct').textContent=ov.pct+'%';
+
+  const weeks=[];
+  for(let d=1;d<=days;d++){const w=Math.ceil(d/7)-1;if(!weeks[w])weeks[w]=[];weeks[w].push(d);}
+  let h='<thead><tr><th class="c-habit week-th">Habits</th>';
+  weeks.forEach((wd,wi)=>{h+=`<th colspan="${wd.length}" class="week-th" style="text-align:center">W${wi+1}</th>`;});
+  h+='<th class="week-th" style="min-width:36px">Done</th><th class="week-th" style="min-width:60px">Prog</th></tr>';
+  h+='<tr><th class="c-habit"></th>';
+  for(let d=1;d<=days;d++){
+    const dt=new Date(y,m,d);const isTd=isCur&&d===td;
+    const shortDay=DN[dt.getDay()][0]; // first letter only
+    h+=`<th class="${isTd?'t-head':''}"><span class="day-name">${shortDay}</span><span class="day-num">${d}</span></th>`;
+  }
+  h+='<th></th><th></th></tr></thead><tbody>';
+
+  if(habits.length===0){
+    h+=`<tr><td class="c-habit"></td><td colspan="${days+2}" class="empty-td">No habits yet!<br>Tap "+ Add New Habit" 🎯</td></tr>`;
+  } else {
+    habits.forEach(hab=>{
+      const st=monthStats(hab.id,y,m),str=streak(hab.id);
+      const isNeg=hab.type==='negative';
+      const isGrp=hab.type==='group';
+      const collapsed=isGrp&&collapsedGroups[hab.id];
+
+      if(isGrp){
+        // Group header — same accent color as rest
+        h+=`<tr class="group-header-row"><td class="c-habit"><div class="group-name-cell" onclick="toggleCollapse('${hab.id}')">
+          <span style="font-size:13px">${hab.emoji}</span>
+          <span class="group-label">${hab.name}</span>
+          <span class="group-pct">${st.pct}%</span>
+          <span class="group-toggle">${collapsed?'▶':'▼'}</span>
+        </div></td>`;
+        for(let d=1;d<=days;d++){
+          const isFut=isCur&&d>td;
+          const doneSubs=isFut?0:groupSubDone(hab,y,m,d);
+          const total=(hab.subs||[]).length;
+          const allDone=!isFut&&total>0&&doneSubs===total;
+          h+=`<td style="padding:2px"><div class="group-ck${allDone?' all-done':''}">${isFut?'':allDone?'✓':doneSubs>0?doneSubs:''}</div></td>`;
+        }
+        h+=`<td style="font-size:10px;font-weight:700;color:var(--accent);text-align:center">${st.done}</td>
+            <td class="progcell"><div class="minibar"><div class="minibar-fill" style="width:${st.pct}%"></div></div><div class="minipct">${st.pct}%</div></td></tr>`;
+        if(!collapsed){
+          (hab.subs||[]).forEach((sub,si)=>{
+            h+=`<tr class="sub-row"><td class="c-habit"><div class="hci" style="padding-left:6px"><span style="font-size:10px;color:var(--muted)">└</span><span class="hname" style="font-size:10px;color:var(--muted)">${sub}</span></div></td>`;
+            for(let d=1;d<=days;d++){
+              const isFut=isCur&&d>td;
+              const key=`${hab.id}_sub${si}_${y}_${m}_${d}`;
+              const done=!isFut&&checks[key];
+              h+=`<td style="padding:1px"><div class="sub-ck${done?' done':''}${isFut?' fut':''}" ${!isFut?`onclick="toggleSub('${hab.id}',${si},${y},${m},${d})"`:''}">${done?'✓':''}</div></td>`;
+            }
+            h+='<td></td><td></td></tr>';
+          });
+        }
+      } else {
+        h+=`<tr class="${isNeg?'neg-row':''}"><td class="c-habit"><div class="hci">
+          <span class="hemoji">${hab.emoji}</span>
+          <span class="hname">${hab.name}${isNeg?'<span class="neg-badge">✗</span>':''}${str>1?' 🔥'+str:''}</span>
+        </div></td>`;
+        for(let d=1;d<=days;d++){
+          const isTd=isCur&&d===td,isFut=isCur&&d>td;
+          const raw=checks[k(hab.id,y,m,d)];
+          let cls='ck';
+          if(isNeg){if(raw)cls+=' neg-done';if(isTd)cls+=' tc-neg';}
+          else{if(raw)cls+=' done';if(isTd)cls+=' tc';}
+          if(isFut)cls+=' fut';
+          const sym=isNeg?(raw?'✗':''):(raw?'✓':'');
+          h+=`<td style="padding:2px"><div class="${cls}" ${!isFut?`onclick="toggle('${hab.id}',${y},${m},${d})"`:''}">${sym}</div></td>`;
+        }
+        const doneColor=isNeg?'color:var(--red)':'color:var(--accent)';
+        h+=`<td style="font-size:10px;font-weight:700;${doneColor};text-align:center">${st.done}</td>
+            <td class="progcell"><div class="minibar"><div class="minibar-fill${isNeg?' neg':''}" style="width:${st.pct}%"></div></div><div class="minipct">${st.pct}%</div></td></tr>`;
+      }
+    });
+  }
+
+  [{label:'Done',fn:d=>habits.filter(h=>isHabDone(h,y,m,d)).length,cls:'pct-cell'},
+   {label:'Left',fn:d=>habits.filter(h=>!isHabDone(h,y,m,d)).length,cls:''},
+  ].forEach(sr=>{
+    h+=`<tr class="stats-row"><td class="c-habit"><div class="stat-cell" style="text-align:left;padding-left:8px">${sr.label}</div></td>`;
+    for(let d=1;d<=days;d++){const fut=isCur&&d>td;h+=`<td style="padding:2px" class="${sr.cls}"><div class="stat-cell">${fut?'':sr.fn(d)}</div></td>`;}
+    h+='<td></td><td></td></tr>';
+  });
+  h+='</tbody>';
+  document.getElementById('mainTable').innerHTML=h;
+  if(isCur){setTimeout(()=>{const w=document.querySelector('.table-outer');if(w)w.scrollLeft=Math.max(0,140+(td-1)*28-w.clientWidth/2);},80);}
+}
+function goMonth(m){vm=m;renderMonthly();}
+function chMonth(dir){vm+=dir;if(vm<0){vm=11;vy--;}if(vm>11){vm=0;vy++;}renderMonthly();}
+
+let pendingDelId=null;
+function delH(id){
+  closeSettings();
+  pendingDelId=id;
+  const hab=habits.find(h=>h.id===id);
+  document.getElementById('delHabitName').textContent=hab?hab.emoji+' '+hab.name:'';
+  document.getElementById('delOverlay').classList.add('open');
+}
+function closeDelModal(){
+  document.getElementById('delOverlay').classList.remove('open');
+  pendingDelId=null;
+}
+function confirmDel(){
+  if(pendingDelId){habits=habits.filter(h=>h.id!==pendingDelId);sv();renderAll();}
+  document.getElementById('delOverlay').classList.remove('open');
+  pendingDelId=null;
+  renderSettings();
+}
+document.getElementById('delOverlay').addEventListener('click',e=>{if(e.target===document.getElementById('delOverlay'))closeDelModal();});
+
+// ===== WEEKLY =====
+const isMobile=()=>window.innerWidth<=600;
+
+function renderWeekly(){
+  const base=new Date(now);
+  base.setDate(base.getDate()-((base.getDay()+6)%7)+weekOffset*7);
+  const days=Array.from({length:7},(_,i)=>{const d=new Date(base);d.setDate(base.getDate()+i);return d;});
+  const s=days[0],e=days[6];
+  document.getElementById('weekLabel').textContent=`${MS[s.getMonth()]} ${s.getDate()} – ${MS[e.getMonth()]} ${e.getDate()}`;
+
+  // On mobile: only show today's card by default (current week offset=0 shows today)
+  const visibleDays = isMobile() ? days : days;
+  document.getElementById('dayCards').innerHTML=visibleDays.map(date=>{
+    const y=date.getFullYear(),m=date.getMonth(),d=date.getDate();
+    const isToday=date.toDateString()===now.toDateString();
+    const isFut=date>now;
+    const doneCnt=isFut?0:habits.filter(h=>isHabDone(h,y,m,d)).length;
+    const total=habits.length;
+    const pct=total>0?Math.round(doneCnt/total*100):0;
+
+    const tasks=habits.length===0
+      ?`<div style="text-align:center;color:var(--muted);font-size:12px;padding:12px">No habits yet</div>`
+      :habits.map(hab=>{
+          const isNeg=hab.type==='negative';
+          const isGrp=hab.type==='group';
+          const raw=!isFut&&checks[k(hab.id,y,m,d)];
+          const done=!isFut&&isHabDone(hab,y,m,d);
+
+          if(isGrp){
+            const subRows=(hab.subs||[]).map((sub,si)=>{
+              const sd=!isFut&&checks[`${hab.id}_sub${si}_${y}_${m}_${d}`];
+              return`<div class="task-item ${sd?'done-task':''}" style="padding-left:30px" onclick="${!isFut?`toggleSub('${hab.id}',${si},${y},${m},${d})`:''}">
+                <div class="task-chk">${sd?'✓':''}</div>
+                <div class="task-nm" style="font-size:12px">${sub}</div>
+              </div>`;
+            }).join('');
+            return`<div class="task-item" style="background:var(--accent-dim);border-radius:10px;cursor:default">
+              <div class="task-nm"><b style="font-size:12px">${hab.emoji} ${hab.name}</b></div>
+            </div>${subRows}`;
+          }
+          const cls='task-item'+(isNeg?' neg-task':'')+(isNeg&&raw?' neg-done-task':'')+((!isNeg&&done)?' done-task':'')+(isToday?' today-task':'');
+          return`<div class="${cls}" onclick="${!isFut&&!isGrp?`toggle('${hab.id}',${y},${m},${d})`:''}">
+            <div class="task-chk">${isNeg&&raw?'✗':(!isNeg&&done)?'✓':''}</div>
+            <div class="task-nm">${hab.emoji} ${hab.name}${isNeg?' <span style="font-size:9px;color:var(--red)">(avoid)</span>':''}</div>
+          </div>`;
+        }).join('');
+
+    return`<div class="day-card ${isToday?'today-card':''}">
+      <div class="day-card-prog"><div class="day-card-prog-fill" style="width:${pct}%"></div></div>
+      <div class="day-card-hdr">
+        <div>
+          <div class="day-card-name">${DFULL[date.getDay()]}</div>
+          <div class="day-card-date" style="font-size:11px;color:var(--muted);margin-top:2px">${MS[m]} ${d}${isToday?' · Today':''}</div>
+        </div>
+        <div class="day-card-pct">${pct}%</div>
+      </div>
+      <div class="day-tasks-wrap">${tasks}</div>
+    </div>`;
+  }).join('');
+}
+function chWeek(dir){weekOffset+=dir;renderWeekly();}
+
+// ===== CHARTS (simplified) =====
+function renderCharts(){
+  const y=now.getFullYear(),m=now.getMonth(),td=now.getDate();
+  const ov=calcOverallProgress(y,m);
+  const maxStr=habits.length>0?Math.max(...habits.map(h=>streak(h.id))):0;
+  const todayDone=habits.filter(h=>isHabDone(h,y,m,td)).length;
+  const negClean=habits.filter(h=>h.type==='negative'&&monthStats(h.id,y,m).pct>=80).length;
+  document.getElementById('statsGrid').innerHTML=`
+    <div class="stat-card"><div class="stat-big">${ov.pct}%</div><div class="stat-lbl">Monthly Progress</div></div>
+    <div class="stat-card"><div class="stat-big">${todayDone}/${habits.length}</div><div class="stat-lbl">Today Done</div></div>
+    <div class="stat-card"><div class="stat-big">${maxStr}🔥</div><div class="stat-lbl">Best Streak</div></div>
+    <div class="stat-card"><div class="stat-big">${ov.totalDone}</div><div class="stat-lbl">Total Done</div></div>
+  `;
+  const hb=document.getElementById('habitBars');
+  if(habits.length===0){hb.innerHTML='<div style="color:var(--muted);font-size:12px;text-align:center">No habits yet</div>';return;}
+  hb.innerHTML=habits.map(hab=>{
+    const st=monthStats(hab.id,y,m);
+    const isNeg=hab.type==='negative';
+    return`<div class="hb-row">
+      <div class="hb-em">${hab.emoji}</div>
+      <div class="hb-nm">${hab.name}</div>
+      <div class="hb-bg"><div class="hb-fill${isNeg?' neg':''}" style="width:${st.pct}%"></div></div>
+      <div class="hb-pct${isNeg?' neg':''}">${st.pct}%</div>
+    </div>`;
+  }).join('');
+}
+
+// ===== PROGRESS =====
+function renderProgress(){
+  const y=now.getFullYear(),m=now.getMonth(),td=now.getDate();
+  const pi=document.getElementById('progressInner');
+  if(habits.length===0){pi.innerHTML='<div style="text-align:center;color:var(--muted);padding:50px;font-size:14px">No habits yet!<br>Add habits from Monthly tab 🎯</div>';return;}
+  pi.innerHTML=habits.map(hab=>{
+    const st=monthStats(hab.id,y,m),str=streak(hab.id);
+    const days2=daysIn(y,m);
+    const isNeg=hab.type==='negative';
+    const isGrp=hab.type==='group';
+    const accentColor=isNeg?'var(--red)':'var(--accent)';
+    const dots=Array.from({length:days2},(_,i)=>{
+      const d=i+1;const done=isHabDone(hab,y,m,d);const fut=d>td;
+      return`<div class="hm-dot" style="background:${done?accentColor:fut?'var(--bg)':'var(--border)'}"></div>`;
+    }).join('');
+    return`<div class="habit-detail-card ${isNeg?'neg-card':''}">
+      <div class="hd-top">
+        <div class="hd-emoji">${hab.emoji}</div>
+        <div class="hd-info">
+          <div class="hd-name">${hab.name}${isNeg?' <span style="font-size:9px;color:var(--red);background:var(--red-dim);padding:1px 6px;border-radius:5px">AVOID</span>':''}${isGrp?' <span style="font-size:9px;color:var(--accent);background:var(--accent-dim);padding:1px 6px;border-radius:5px">GROUP</span>':''}</div>
+          <div class="hd-streak">${str>0?'🔥 '+str+' day streak':'No streak yet'}</div>
+        </div>
+        <div class="hd-pct">
+          <div class="hd-pct-val${isNeg?' neg':''}" style="color:${accentColor}">${st.pct}%</div>
+          <div class="hd-pct-lbl">this month</div>
+        </div>
+      </div>
+      <div class="heatmap">${dots}</div>
+      <div class="hd-counters">
+        <div class="hd-counter"><div class="hd-cval" style="color:${accentColor}">${st.done}</div><div class="hd-clbl">${isNeg?'Clean ✓':'Done ✓'}</div></div>
+        <div class="hd-counter"><div class="hd-cval" style="color:var(--muted)">${st.lim-st.done}</div><div class="hd-clbl">${isNeg?'Slipped':'Missed'}</div></div>
+        <div class="hd-counter"><div class="hd-cval" style="color:${accentColor}">${str}🔥</div><div class="hd-clbl">Streak</div></div>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+// ===== SETTINGS =====
+function renderSettings(){
+  const el=document.getElementById('habitSettingsList');
+  if(habits.length===0){
+    el.innerHTML='<div style="padding:20px;text-align:center;color:var(--muted);font-size:13px">No habits yet. Tap ➕ to add one.</div>';
+    return;
+  }
+  el.innerHTML=habits.map(hab=>{
+    const isNeg=hab.type==='negative';
+    const isGrp=hab.type==='group';
+    const typeLabel=isNeg?'Negative':isGrp?`Group (${(hab.subs||[]).length} items)`:'Positive';
+    const typeCls=isNeg?'neg':isGrp?'grp':'';
+    return`<div class="hset-row">
+      <span class="drag-handle">⋮⋮</span>
+      <div class="hset-emoji">${hab.emoji}</div>
+      <div class="hset-info">
+        <div class="hset-name">${hab.name}</div>
+        <div class="hset-type ${typeCls}">${typeLabel}</div>
+      </div>
+      <div class="hset-actions">
+        <button class="hset-btn" onclick="openEditModal('${hab.id}')">✏️ Edit</button>
+        <button class="hset-btn del" onclick="delH('${hab.id}')">🗑️</button>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+// ===== MODAL (Add/Edit) =====
+function setHabType(type){
+  selHabType=type;
+  document.getElementById('typeBtnPos').className='type-btn'+(type==='positive'?' active-pos':'');
+  document.getElementById('typeBtnNeg').className='type-btn'+(type==='negative'?' active-neg':'');
+  document.getElementById('typeBtnGrp').className='type-btn'+(type==='group'?' active-grp':'');
+  document.getElementById('subEditor').style.display=type==='group'?'block':'none';
+  const saveBtn=document.getElementById('saveBtn');
+  saveBtn.className=type==='negative'?'bsav neg':'bsav';
+}
+
+function openModal(){
+  closeSettings();
+  editingHabId=null;
+  selHabType='positive';subItems=[];selEm='💪';
+  document.getElementById('modalTitle').textContent='New Habit 🎯';
+  setHabType('positive');
+  document.getElementById('hinput').value='';
+  document.getElementById('emojiDirect').style.display='none';
+  document.getElementById('mOverlay').classList.add('open');
+  document.getElementById('hinput').focus();
+  renderEP();renderSubList();
+}
+
+function openEditModal(id){
+  closeSettings();
+  const hab=habits.find(h=>h.id===id);
+  if(!hab)return;
+  editingHabId=id;
+  selHabType=hab.type||'positive';
+  selEm=hab.emoji||'💪';
+  subItems=[...(hab.subs||[])];
+  document.getElementById('modalTitle').textContent='Edit Habit ✏️';
+  setHabType(selHabType);
+  document.getElementById('hinput').value=hab.name;
+  document.getElementById('emojiDirect').style.display='none';
+  document.getElementById('mOverlay').classList.add('open');
+  renderEP();renderSubList();
+}
+
+function closeModal(){
+  document.getElementById('mOverlay').classList.remove('open');
+  editingHabId=null;
+  renderSettings();
+}
+
+function renderEP(){
+  document.getElementById('epicker').innerHTML=EM.map(e=>
+    `<div class="ep ${e===selEm?'sel':''}" onclick="pickEm('${e}')">${e}</div>`
+  ).join('');
+}
+function pickEm(e){selEm=e;renderEP();}
+function openEmojiKeyboard(){
+  const inp=document.getElementById('emojiDirect');
+  inp.style.display=inp.style.display==='none'?'block':'none';
+  if(inp.style.display==='block')inp.focus();
+}
+function pickDirectEmoji(val){
+  // Get first emoji character
+  const arr=[...val];
+  if(arr.length>0){selEm=arr[0];renderEP();}
+}
+
+function addSubItem(){subItems.push('');renderSubList();}
+function removeSubItem(i){subItems.splice(i,1);renderSubList();}
+function updateSubItem(i,v){subItems[i]=v;}
+function renderSubList(){
+  document.getElementById('subList').innerHTML=subItems.map((s,i)=>
+    `<div class="sub-item-row">
+      <input type="text" placeholder="Item name..." value="${s}" oninput="updateSubItem(${i},this.value)" maxlength="20">
+      <button class="sub-rm" onclick="removeSubItem(${i})">✕</button>
+    </div>`
+  ).join('');
+}
+
+function saveHabit(){
+  const name=document.getElementById('hinput').value.trim();
+  if(!name){document.getElementById('hinput').focus();return;}
+  if(editingHabId){
+    // Edit existing
+    const idx=habits.findIndex(h=>h.id===editingHabId);
+    if(idx>=0){
+      habits[idx].name=name;habits[idx].emoji=selEm;habits[idx].type=selHabType;
+      if(selHabType==='group'){
+        habits[idx].subs=subItems.map(s=>s.trim()).filter(s=>s);
+        if(!habits[idx].subs.length)habits[idx].subs=['Item 1'];
+      } else delete habits[idx].subs;
+    }
+  } else {
+    const hab={id:Date.now().toString(),name,emoji:selEm,type:selHabType,since:Date.now()};
+    if(selHabType==='group'){
+      hab.subs=subItems.map(s=>s.trim()).filter(s=>s);
+      if(!hab.subs.length)hab.subs=['Item 1'];
+    }
+    habits.push(hab);
+  }
+  const wasEditing=!!editingHabId;
+  sv();
+  document.getElementById('mOverlay').classList.remove('open');
+  editingHabId=null;
+  renderAll();
+  if(wasEditing) openSettings();
+}
+
+document.getElementById('mOverlay').addEventListener('click',e=>{if(e.target===document.getElementById('mOverlay'))closeModal();});
+document.getElementById('hinput').addEventListener('keydown',e=>{if(e.key==='Enter')saveHabit();});
+
+// ===== SHARE =====
+function openShare(){
+  document.getElementById('shareMonthLabel').textContent=MN[vm]+' '+vy;
+  document.getElementById('shareOverlay').classList.add('open');
+  requestAnimationFrame(()=>setTimeout(drawShareCanvas,30));
+}
+function closeShare(){document.getElementById('shareOverlay').classList.remove('open');}
+
+function drawShareCanvas(){
+  const y=vy,m=vm,days=daysIn(y,m);
+  const isCur=y===now.getFullYear()&&m===now.getMonth();
+  const td=isCur?now.getDate():days;
+  const cs=getComputedStyle(document.documentElement);
+  const C={
+    bg:cs.getPropertyValue('--bg').trim(),
+    surf:cs.getPropertyValue('--surface').trim(),
+    surf2:cs.getPropertyValue('--surface2').trim(),
+    accent:cs.getPropertyValue('--accent').trim(),
+    accentDim:cs.getPropertyValue('--accent-dim').trim(),
+    text:cs.getPropertyValue('--text').trim(),
+    muted:cs.getPropertyValue('--muted').trim(),
+    border:cs.getPropertyValue('--border').trim(),
+  };
+  const DPR=2,CELL=26,HCOL=134,ROWH=28,HEADH=44,PAD=14,R=10;
+  const EXTRA_W=[40,64];
+  const totalW=PAD*2+HCOL+days*CELL+EXTRA_W.reduce((a,b)=>a+b,0);
+  const totalH=PAD*2+HEADH+habits.length*ROWH+4;
+  const cv=document.getElementById('shareCanvas');
+  cv.width=totalW*DPR;cv.height=totalH*DPR;
+  cv.style.width=totalW+'px';cv.style.height=totalH+'px';
+  const ctx=cv.getContext('2d',{willReadFrequently:false,alpha:false});ctx.scale(DPR,DPR);
+  rr(ctx,0,0,totalW,totalH,R,C.bg);
+  rr(ctx,PAD,PAD,totalW-PAD*2,HEADH,R,C.surf2);
+  const sX=PAD+HCOL;
+  const DN2=['Su','Mo','Tu','We','Th','Fr','Sa'];
+  for(let d=1;d<=days;d++){
+    const x=sX+(d-1)*CELL;const isT=isCur&&d===td;
+    if(isT){ctx.fillStyle=C.accentDim;ctx.fillRect(x,PAD,CELL,HEADH);}
+    const dt=new Date(y,m,d);
+    ctx.fillStyle=isT?C.accent:C.muted;ctx.font='600 8px Inter,sans-serif';ctx.textAlign='center';
+    ctx.fillText(DN2[dt.getDay()],x+CELL/2,PAD+13);
+    ctx.fillStyle=isT?C.accent:C.text;ctx.font='700 10px Inter,sans-serif';
+    ctx.fillText(d,x+CELL/2,PAD+27);
+  }
+  let ex=sX+days*CELL;
+  ['Done','Progress'].forEach((lbl,i)=>{
+    ctx.fillStyle=C.muted;ctx.font='600 9px Inter,sans-serif';ctx.textAlign='center';
+    ctx.fillText(lbl,ex+EXTRA_W[i]/2,PAD+22);ex+=EXTRA_W[i];
+  });
+  ctx.fillStyle=C.accent;ctx.font='700 11px Inter,sans-serif';ctx.textAlign='left';
+  ctx.fillText('Habits',PAD+10,PAD+26);
+  ctx.fillStyle=C.muted;ctx.font='600 9px Inter,sans-serif';ctx.textAlign='right';
+  ctx.fillText(MN[m]+' '+y,totalW-PAD,PAD+14);
+
+  habits.forEach((hab,ri)=>{
+    const ry=PAD+HEADH+ri*ROWH;
+    rr(ctx,PAD,ry,totalW-PAD*2,ROWH,0,ri%2===0?C.surf:C.surf2);
+    const isNeg=hab.type==='negative';
+    const ac=isNeg?'#f25c5c':C.accent;
+    const str=streak(hab.id);
+    ctx.fillStyle=C.text;ctx.font='600 11px Inter,sans-serif';ctx.textAlign='left';
+    ctx.fillText(hab.emoji+' '+hab.name+(str>1?' 🔥'+str:''),PAD+8,ry+ROWH/2+4,HCOL-16);
+    for(let d=1;d<=days;d++){
+      const cx=sX+(d-1)*CELL+CELL/2,cy=ry+ROWH/2;
+      const done=isHabDone(hab,y,m,d);
+      const raw=checks[k(hab.id,y,m,d)];
+      const fut=isCur&&d>td;const BOX=15;
+      rr(ctx,cx-BOX/2,cy-BOX/2,BOX,BOX,4,done?C.accentDim:C.surf2);
+      if(done){ctx.fillStyle=ac;ctx.font='bold 10px Inter,sans-serif';ctx.textAlign='center';ctx.fillText('✓',cx,cy+4);}
+      else if(isNeg&&raw){ctx.fillStyle='#f25c5c';ctx.font='bold 10px Inter,sans-serif';ctx.textAlign='center';ctx.fillText('✗',cx,cy+4);}
+      if(fut){ctx.globalAlpha=0.18;rr(ctx,cx-BOX/2,cy-BOX/2,BOX,BOX,4,C.surf2);ctx.globalAlpha=1;}
+    }
+    const st=monthStats(hab.id,y,m);
+    let ex2=sX+days*CELL;
+    ctx.font='700 10px Inter,sans-serif';ctx.textAlign='center';
+    ctx.fillStyle=ac;ctx.fillText(st.done,ex2+EXTRA_W[0]/2,ry+ROWH/2+4);ex2+=EXTRA_W[0];
+    const bx=ex2+6,bw=EXTRA_W[1]-12,bh=5,by=ry+ROWH/2-2;
+    rr(ctx,bx,by,bw,bh,3,C.border);
+    if(st.pct>0)rr(ctx,bx,by,bw*st.pct/100,bh,3,ac);
+    ctx.fillStyle=C.muted;ctx.font='600 8px Inter,sans-serif';
+    ctx.fillText(st.pct+'%',ex2+EXTRA_W[1]/2,ry+ROWH/2+10);
+  });
+  ctx.strokeStyle=C.border;ctx.lineWidth=1;ctx.beginPath();rrPath(ctx,0,0,totalW,totalH,R);ctx.stroke();
+}
+function rr(ctx,x,y,w,h,r,fill){ctx.fillStyle=fill;ctx.beginPath();rrPath(ctx,x,y,w,h,r);ctx.fill();}
+function rrPath(ctx,x,y,w,h,r){
+  ctx.moveTo(x+r,y);ctx.lineTo(x+w-r,y);ctx.arcTo(x+w,y,x+w,y+r,r);
+  ctx.lineTo(x+w,y+h-r);ctx.arcTo(x+w,y+h,x+w-r,y+h,r);
+  ctx.lineTo(x+r,y+h);ctx.arcTo(x,y+h,x,y+h-r,r);
+  ctx.lineTo(x,y+r);ctx.arcTo(x,y,x+r,y,r);ctx.closePath();
+}
+function shareImage(){
+  const cv=document.getElementById('shareCanvas');const url=cv.toDataURL('image/png');
+  if(navigator.share){cv.toBlob(blob=>{const f=new File([blob],'habits.png',{type:'image/png'});navigator.share({files:[f]}).catch(()=>fallbackDownload(url));});}
+  else fallbackDownload(url);
+}
+function fallbackDownload(url){const a=document.createElement('a');a.href=url;a.download='habits.png';a.click();showToast('⬇️ Saved!');}
+function showToast(msg){const t=document.getElementById('copiedToast');t.textContent=msg||'✓';t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2200);}
+document.getElementById('shareOverlay').addEventListener('click',e=>{if(e.target===document.getElementById('shareOverlay'))closeShare();});
+
+// ===== RENDER ALL =====
+function renderAll(){
+  renderMonthly();renderWeekly();renderCharts();renderProgress();renderSettings();
+}
+
+loadTheme();
+renderAll();
+</script>
+</body>
+</html>
