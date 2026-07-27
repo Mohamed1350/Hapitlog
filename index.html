@@ -34,8 +34,8 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);heigh
 
 /* PAGES */
 .pages{flex:1;min-height:0;display:flex;flex-direction:column;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;touch-action:pan-y;max-width:100%;}
-.page{display:flex;flex-direction:column;width:100%;flex-shrink:0;min-height:100vh;}
-.page#page-footer{min-height:unset;}
+.page{display:flex;flex-direction:column;width:100%;flex-shrink:0;}
+.page#page-footer{}
 
 /* TOP BAR */
 .top-bar{position:sticky;top:0;z-index:50;background:var(--card-bg);border-bottom:1px solid var(--border);padding:5px 10px;display:flex;align-items:center;justify-content:space-between;flex-shrink:0;}
@@ -44,9 +44,9 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);heigh
 .icon-btn:active{opacity:.7;}
 
 /* MONTHLY STATS */
-.monthly-stats-bar{background:var(--card-bg);padding:4px 8px 6px;flex-shrink:0;}
-.mstats-row{display:flex;gap:6px;margin-bottom:4px;}
-.mstat{flex:1;background:var(--stat-bg);border-radius:12px;padding:5px 6px;text-align:center;}
+.monthly-stats-bar{background:var(--card-bg);padding:4px 8px 5px;flex-shrink:0;}
+.mstats-row{display:flex;gap:5px;margin-bottom:4px;}
+.mstat{flex:1;background:var(--stat-bg);border-radius:10px;padding:5px 6px;text-align:center;}
 .mstat-val{font-size:14px;font-weight:800;color:var(--accent);}
 .mstat-lbl{font-size:9px;color:var(--muted);margin-top:1px;}
 .prog-row{display:flex;align-items:center;gap:6px;}
@@ -54,8 +54,6 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);heigh
 .prog-fill{height:100%;background:var(--accent);border-radius:10px;transition:width .4s;}
 .prog-pct{font-size:11px;font-weight:700;color:var(--accent);min-width:32px;}
 
-.mob-week-nav{display:flex;align-items:center;justify-content:space-between;padding:4px 8px;background:var(--bg);}
-.mob-week-label{font-size:13px;font-weight:700;color:var(--text);}
 .month-tabs-wrap{background:var(--card-bg);border-bottom:1px solid var(--border);flex-shrink:0;display:flex;overflow-x:auto;scrollbar-width:none;position:sticky;top:61px;z-index:40;}
 .month-tabs-wrap::-webkit-scrollbar{display:none;}
 .mtab{padding:9px 14px;font-size:12px;font-weight:600;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap;flex-shrink:0;}
@@ -63,45 +61,42 @@ body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);heigh
 
 /* TABLE */
 .table-outer{overflow-x:auto;overflow-y:visible;flex-shrink:0;width:100%;}
-table{border-collapse:separate;border-spacing:2px;width:100%;padding:4px;}
-.c-habit{position:sticky;left:0;z-index:10;background:var(--card-bg);min-width:130px;max-width:150px;}
-thead th{background:var(--header-bg);font-size:10px;font-weight:600;color:var(--muted);text-align:center;padding:4px 2px;border-radius:8px;}
-thead th.c-habit{background:var(--header-bg);color:var(--accent);text-align:left;padding:5px 8px;border-radius:10px;}
+table{border-collapse:separate;border-spacing:2px;width:100%;padding:3px;}
+.c-habit{position:sticky;left:0;z-index:10;background:var(--card-bg);min-width:140px;max-width:155px;}
+thead th{background:var(--header-bg);font-size:10px;font-weight:600;color:var(--muted);text-align:center;padding:5px 3px;border-radius:8px;}
+thead th.c-habit{background:var(--header-bg);color:var(--accent);text-align:left;padding:6px 10px;border-radius:10px;}
 .week-th{background:var(--header-bg) !important;color:var(--accent) !important;font-weight:700 !important;}
 .day-name{font-size:9px;color:var(--muted);display:block;}
 .day-num{font-size:11px;font-weight:700;color:var(--text);display:block;}
 .t-head{background:var(--accent-dim) !important;}
 .t-head .day-num{color:var(--accent);}
 tbody td{text-align:center;padding:1px;}
-tbody td.c-habit{text-align:left;padding:2px 5px;background:var(--card-bg);}
-.hci{display:flex;align-items:center;gap:5px;padding:3px 2px;}
-.hemoji{font-size:13px;}
+tbody td.c-habit{text-align:left;padding:2px 6px;background:var(--card-bg);}
+.hci{display:flex;align-items:center;gap:6px;padding:4px 2px;}
+.hemoji{font-size:14px;}
 .hname{font-size:11px;font-weight:600;flex:1;overflow:hidden;text-overflow:ellipsis;color:var(--text);}
 .hdel{background:none;border:none;color:var(--border);cursor:pointer;font-size:12px;padding:2px 4px;display:none;}
 tbody tr:hover .hdel{display:inline;}
 .hdel:hover{color:var(--red);}
 
-/* NEGATIVE row */
-.neg-row td.c-habit{background:rgba(242,92,92,0.06);}
+/* NEGATIVE row — same bg as regular */
+.neg-row td.c-habit{background:var(--card-bg);}
 .neg-badge{font-size:8px;background:var(--red-dim);color:var(--red);border-radius:5px;padding:1px 4px;margin-left:3px;}
 .ck.neg-done{background:rgba(242,92,92,0.25);color:#ff4444;}
 
-/* GROUP - plain, no card border */
-.group-header-row td{background:var(--accent-dim) !important;}
-.group-header-row td.c-habit{background:var(--accent-dim) !important;}
-.group-name-cell{display:flex;align-items:center;gap:6px;padding:5px 8px;cursor:pointer;}
-.group-toggle{font-size:10px;color:var(--muted);}
-.group-label{font-size:11px;font-weight:700;color:var(--accent);}
-.group-pct{font-size:10px;font-weight:600;color:var(--muted);margin-left:auto;}
-.group-ck{cursor:pointer;width:22px;height:22px;background:var(--accent-dim);border-radius:8px;display:inline-flex;align-items:center;justify-content:center;margin:2px;font-size:10px;color:var(--accent);font-weight:700;border:1.5px solid rgba(255,255,255,0.1);}
-.group-ck.all-done{background:var(--accent);border-color:var(--accent);color:var(--bg);font-size:12px;}
-.sub-row td.c-habit{background:rgba(255,255,255,0.02) !important;padding-left:18px !important;}
-.sub-ck{cursor:pointer;width:28px;height:28px;background:var(--stat-bg);border-radius:8px;display:inline-flex;align-items:center;justify-content:center;margin:1px;font-size:13px;transition:all .15s;}
-.sub-ck.done{background:var(--accent-dim);color:var(--accent);}
-.sub-ck.fut{opacity:.2;cursor:default;}
+/* GROUP — same look as regular habits, just an organizer */
+.group-header-row td{background:var(--card-bg) !important;}
+.group-header-row td.c-habit{background:var(--card-bg) !important;}
+.group-name-cell{display:flex;align-items:center;gap:6px;padding:4px 2px;cursor:pointer;}
+.group-toggle{display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:5px;background:var(--stat-bg);border:1px solid var(--border);color:var(--muted);font-size:11px;font-weight:700;flex-shrink:0;transition:transform 0.25s cubic-bezier(0.4,0,0.2,1);transform:rotate(90deg);}
+.group-toggle.collapsed{transform:rotate(0deg);}
+.group-label{font-size:11px;font-weight:600;color:var(--text);}
+/* sub-rows same as regular rows */
+.sub-row td.c-habit{background:var(--card-bg) !important;padding-left:20px !important;}
+.sub-row td{background:var(--card-bg);}
 
 /* CHECKBOXES */
-.ck{cursor:pointer;width:28px;height:28px;background:var(--stat-bg);border-radius:8px;display:inline-flex;align-items:center;justify-content:center;margin:1px;transition:all .15s;font-size:13px;}
+.ck{cursor:pointer;width:22px;height:22px;background:var(--stat-bg);border-radius:8px;display:inline-flex;align-items:center;justify-content:center;margin:2px;transition:all .15s;font-size:11px;}
 .ck.done{background:var(--accent-dim);color:var(--accent);}
 .ck.neg-done{background:var(--red-dim);color:var(--red);}
 .ck.tc{outline:2px solid var(--accent);outline-offset:1px;}
@@ -122,7 +117,7 @@ tbody tr:hover .hdel{display:inline;}
 .add-btn-bar button:active{background:var(--accent-dim);}
 
 /* WEEKLY — card on paper style */
-.weekly-inner{padding:6px;display:flex;flex-direction:column;gap:6px;}
+.weekly-inner{padding:5px;display:flex;flex-direction:column;gap:5px;}
 .week-nav-bar{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:var(--bg);padding:6px 0;z-index:30;}
 .wnav-btn{background:var(--stat-bg);border:1px solid var(--border);color:var(--text);width:36px;height:36px;border-radius:12px;cursor:pointer;font-size:18px;display:flex;align-items:center;justify-content:center;}
 .week-label-txt{font-size:14px;font-weight:700;color:var(--text);}
@@ -147,8 +142,8 @@ tbody tr:hover .hdel{display:inline;}
 .day-card-prog-fill{height:100%;background:var(--accent);transition:width .4s;}
 
 /* CHARTS */
-.charts-inner{padding:6px;display:flex;flex-direction:column;gap:8px;}
-.chart-card{background:var(--card-bg);border-radius:16px;border:1px solid var(--border);padding:10px;}
+.charts-inner{padding:5px;display:flex;flex-direction:column;gap:6px;}
+.chart-card{background:var(--card-bg);border-radius:14px;border:1px solid var(--border);padding:10px;}
 .chart-card-title{font-size:12px;font-weight:700;color:var(--muted);margin-bottom:14px;text-transform:uppercase;letter-spacing:.5px;}
 .stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
 .stat-card{background:var(--card-bg);border:1px solid var(--border);border-radius:18px;padding:16px;text-align:center;}
@@ -226,96 +221,104 @@ tbody tr:hover .hdel{display:inline;}
 
   /* Bottom nav */
   .side-nav{width:100%;height:48px;flex-direction:row;border-right:none;border-top:1px solid var(--border);padding:0;gap:0;position:fixed;bottom:0;top:unset;align-self:unset;z-index:200;justify-content:space-around;align-items:center;}
-  .nav-item{flex-direction:column;padding:3px 2px;font-size:8px;flex:1;border-radius:8px;margin:2px 2px;}
+  .nav-item{flex-direction:column;padding:3px 2px;font-size:8px;flex:1;border-radius:8px;margin:2px;}
   .nav-icon{font-size:16px;}
 
   /* Pages */
   .pages{padding-bottom:48px;overflow-x:hidden;}
-  .page{min-height:calc(100vh - 48px);}
+  .page{min-height:auto;}
 
   /* Top bar */
   .top-bar{padding:4px 7px;}
   .top-bar-title{font-size:13px;}
-  .icon-btn{width:30px;height:30px;font-size:14px;}
+  .icon-btn{width:28px;height:28px;font-size:13px;border-radius:8px;}
 
   /* Monthly stats compact */
-  .mstats-row{gap:4px;}
-  .mstat{padding:4px 3px;border-radius:10px;}
+  .monthly-stats-bar{padding:3px 6px 4px;}
+  .mstats-row{gap:3px;margin-bottom:3px;}
+  .mstat{padding:4px 3px;border-radius:8px;}
   .mstat-val{font-size:13px;}
   .mstat-lbl{font-size:8px;}
-  .prog-bg{height:6px;}
+  .prog-bg{height:5px;}
+  .prog-pct{font-size:10px;}
+  .month-tabs-wrap{display:none;}
 
-  /* MOBILE MONTHLY: hide full-month table + month tabs, show weekly view */
-  #monthTabs{display:none;}
+  /* Desktop table hidden on mobile */
   #mainTableWrap{display:none;}
-  #mobileMonthTable{display:block;}
-  .mob-week-nav{display:flex;align-items:center;justify-content:space-between;padding:4px 8px;background:var(--bg);}
-  .mob-week-label{font-size:13px;font-weight:700;color:var(--text);}
-  /* Mobile weekly table inside monthly page */
-  #mobileMonthTable .table-outer{overflow-x:auto !important;-webkit-overflow-scrolling:touch;width:100%;max-width:100vw;display:block !important;}
+  /* Mobile week table visible */
+  #mobileMonthTable{display:block !important;}
 
-  /* Touch targets — larger checkboxes for accuracy */
-  .ck,.group-ck,.sub-ck{width:32px !important;height:32px !important;border-radius:8px !important;font-size:14px !important;margin:2px !important;}
-  tbody td{padding:0 !important;}
-
-  /* Sticky habit name column in mobile table */
-  .c-habit{position:sticky !important;left:0 !important;z-index:15 !important;min-width:75px !important;max-width:85px !important;font-size:9px;background:var(--card-bg) !important;}
+  /* Table inside mobile week */
+  .table-outer{overflow-x:auto !important;-webkit-overflow-scrolling:touch;width:100%;max-width:100vw;}
+  table{border-spacing:1px;padding:2px;}
+  .c-habit{position:sticky !important;left:0 !important;z-index:15 !important;min-width:68px !important;max-width:78px !important;background:var(--card-bg) !important;}
   thead th.c-habit{background:var(--header-bg) !important;}
-  .neg-row td.c-habit{background:rgba(242,92,92,0.08) !important;}
-  .group-header-row td.c-habit{background:var(--accent-dim) !important;}
-  .sub-row td.c-habit{background:rgba(255,255,255,0.02) !important;}
-  thead th{padding:3px 1px !important;font-size:9px;}
-  .day-name{font-size:8px;display:block;}
+  .neg-row td.c-habit{background:var(--card-bg) !important;}
+  .group-header-row td.c-habit{background:var(--card-bg) !important;}
+  .sub-row td.c-habit{background:var(--card-bg) !important;}
+  /* Checkboxes: 24px — smaller than desktop 22px original but bigger than before */
+  .ck,.group-ck,.sub-ck{width:24px !important;height:24px !important;border-radius:6px !important;font-size:11px !important;margin:1px !important;}
+  thead th{padding:2px 1px !important;font-size:8px;}
+  .day-name{font-size:7px;display:block;}
   .day-num{font-size:9px;font-weight:700;display:block;}
   .week-th{font-size:8px;padding:2px 1px !important;}
-  .hname{font-size:9px;}
-  .hemoji{font-size:12px;}
-  .hci{gap:3px;padding:2px 3px;}
+  .hname{font-size:8px;}
+  .hemoji{font-size:11px;}
+  .hci{gap:2px;padding:1px 2px;}
   .progcell{display:none;}
-  .stat-cell{font-size:8px;padding:2px 1px;}
+  .stat-cell{font-size:7px;padding:1px;}
+  tbody td{padding:0 !important;}
 
   /* Add habit */
-  .add-btn-bar{padding:4px 6px;}
-  .add-btn-bar button{padding:9px;font-size:12px;}
+  .add-btn-bar{padding:3px 6px;}
+  .add-btn-bar button{padding:8px;font-size:12px;border-radius:12px;}
 
-  /* Weekly page — compact cards */
-  .weekly-inner{padding:5px;gap:5px;}
+  /* Weekly page compact */
+  .weekly-inner{padding:4px;gap:4px;}
   .day-card{border-radius:12px;}
-  .day-card-hdr{padding:6px 9px;}
+  .day-card-hdr{padding:5px 8px;}
   .day-card-name{font-size:13px;}
   .day-card-date{font-size:10px;}
   .day-card-pct{font-size:11px;padding:2px 6px;}
-  .day-tasks-wrap{padding:4px 7px 7px;}
-  .task-item{padding:8px 7px;border-radius:9px;margin-bottom:2px;min-height:42px;}
-  .task-chk{width:26px;height:26px;border-radius:8px;font-size:13px;}
-  .task-nm{font-size:13px;}
+  .day-tasks-wrap{padding:3px 6px 6px;}
+  .task-item{padding:7px 7px;border-radius:9px;margin-bottom:2px;}
+  .task-chk{width:22px;height:22px;border-radius:7px;font-size:12px;}
+  .task-nm{font-size:12px;}
+
+  /* Charts */
+  .charts-inner{padding:4px;gap:6px;}
+  .chart-card{padding:8px;border-radius:12px;}
+  .stats-grid{gap:6px;}
+  .stat-card{padding:10px;border-radius:12px;}
+  .stat-big{font-size:20px;}
 
   /* Progress */
-  .progress-inner{padding:5px;gap:5px;}
-  .habit-detail-card{padding:9px;border-radius:12px;}
-  .hd-emoji{font-size:22px;}
-  .hd-name{font-size:13px;}
-  .hd-pct-val{font-size:19px;}
-  .hm-dot{width:15px;height:15px;border-radius:4px;}
-  .hd-counter{padding:7px;}
-  .hd-cval{font-size:15px;}
+  .progress-inner{padding:4px;gap:4px;}
+  .habit-detail-card{padding:8px;border-radius:12px;}
+  .hd-emoji{font-size:20px;}
+  .hd-name{font-size:12px;}
+  .hd-pct-val{font-size:17px;}
+  .hm-dot{width:13px;height:13px;border-radius:4px;}
+  .hd-counter{padding:6px;}
+  .hd-cval{font-size:14px;}
+  .hd-counters{gap:4px;}
 
   /* Settings */
-  .settings-inner{padding:5px;gap:5px;}
-  .hset-row{padding:8px 9px;}
+  .settings-inner{padding:4px;gap:4px;}
+  .hset-row{padding:7px 8px;}
 
-  /* Modals - bottom sheet */
-  .t-panel{border-radius:20px 20px 0 0;padding:16px 14px 36px;}
-  .modal{border-radius:20px 20px 0 0;padding:16px 14px 32px;}
-  .share-panel{border-radius:20px 20px 0 0;padding:16px 14px 36px;}
+  /* Modals */
+  .t-panel{border-radius:18px 18px 0 0;padding:14px 12px 32px;}
+  .modal{border-radius:18px 18px 0 0;padding:14px 12px 28px;}
+  .share-panel{border-radius:18px 18px 0 0;padding:14px 12px 32px;}
 
   /* Color */
-  .color-target-row{gap:4px;}
-  .color-target{font-size:10px;padding:4px 6px;}
-  .cswatch{width:26px;height:26px;}
+  .color-target-row{gap:3px;}
+  .color-target{font-size:10px;padding:4px 5px;}
+  .cswatch{width:24px;height:24px;}
 
   /* Footer */
-  #page-footer > div:first-child{padding:28px 14px 36px;}
+  #page-footer > div:first-child{padding:24px 12px 40px;}
 }
 
 .cpicker-type-row{display:flex;gap:6px;margin-bottom:14px;background:var(--stat-bg);border-radius:12px;padding:3px;}
@@ -395,6 +398,67 @@ tbody tr:hover .hdel{display:inline;}
 /* EDIT HABIT MODAL */
 .edit-overlay{position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:400;display:none;align-items:flex-end;}
 .edit-overlay.open{display:flex;}
+
+/* ONBOARDING */
+.ob-overlay{position:fixed;inset:0;background:var(--bg);z-index:1000;display:none;align-items:center;justify-content:center;padding:24px;opacity:0;transition:opacity .35s ease;}
+.ob-overlay.open{display:flex;}
+.ob-overlay.show{opacity:1;}
+.ob-card{width:100%;max-width:380px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;}
+.ob-emoji{font-size:52px;animation:obPop .5s cubic-bezier(.34,1.56,.64,1);}
+@keyframes obPop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
+.ob-title{font-size:23px;font-weight:800;color:var(--text);}
+.ob-sub{font-size:13px;color:var(--muted);margin-top:-8px;margin-bottom:4px;line-height:1.5;}
+.ob-avatar-pick{width:120px;height:120px;border-radius:50%;background:linear-gradient(145deg,var(--stat-bg),var(--surface2));border:3px dashed var(--border);display:flex;align-items:center;justify-content:center;font-size:38px;cursor:pointer;overflow:hidden;flex-shrink:0;color:var(--muted);transition:all .2s ease;box-shadow:0 4px 18px rgba(0,0,0,.18);}
+.ob-avatar-pick:active{transform:scale(.96);}
+.ob-avatar-pick.has-img{border-style:solid;border-color:var(--accent);}
+.ob-avatar-pick img{width:100%;height:100%;object-fit:cover;}
+.ob-avatar-hint{font-size:11.5px;color:var(--muted);font-weight:600;margin-top:-8px;}
+.ob-avatar-hint.warn{color:var(--red);font-weight:700;}
+.ob-presets-toggle{font-size:11.5px;color:var(--accent);font-weight:700;cursor:pointer;margin-top:-6px;text-decoration:underline;text-underline-offset:2px;}
+.ob-presets{display:none;grid-template-columns:repeat(6,1fr);gap:8px;width:100%;margin-top:-2px;}
+.ob-presets.open{display:grid;}
+.ob-preset-avatar{aspect-ratio:1;border-radius:50%;background:var(--stat-bg);border:2px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:20px;cursor:pointer;transition:all .15s;}
+.ob-preset-avatar:active{transform:scale(.9);}
+.ob-preset-avatar.sel{border-color:var(--accent);background:var(--accent-dim);}
+.ob-fields{width:100%;display:flex;flex-direction:column;gap:10px;}
+.ob-row2{display:flex;gap:10px;width:100%;}
+.ob-row2 .ob-input{flex:1;min-width:0;}
+.ob-input{width:100%;background:var(--input-bg);border:1.5px solid var(--border);border-radius:14px;padding:14px 16px;font-family:inherit;font-size:15px;font-weight:600;color:var(--text);transition:border-color .15s;}
+.ob-input:focus{outline:none;border-color:var(--accent);}
+.ob-input::placeholder{color:var(--muted);font-weight:500;}
+.ob-lbl{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;align-self:flex-start;margin-bottom:-4px;}
+.ob-gender-row{display:flex;gap:8px;width:100%;}
+.ob-gender-btn{flex:1;padding:12px 6px;border-radius:14px;border:1.5px solid var(--border);background:var(--input-bg);color:var(--muted);font-family:inherit;font-size:12.5px;font-weight:700;cursor:pointer;transition:all .15s;}
+.ob-gender-btn.sel{border-color:var(--accent);background:var(--accent-dim);color:var(--accent);}
+.ob-btn{width:100%;padding:15px;border:none;border-radius:14px;background:var(--accent);color:var(--bg);font-family:inherit;font-size:15px;font-weight:800;cursor:pointer;margin-top:4px;transition:opacity .15s,transform .1s;}
+.ob-btn:disabled{opacity:.35;cursor:default;}
+.ob-btn:active:not(:disabled){opacity:.8;transform:scale(.98);}
+.ob-step{display:none;width:100%;flex-direction:column;align-items:center;gap:14px;animation:obSlideIn .4s cubic-bezier(.25,.8,.25,1);}
+.ob-step.active{display:flex;}
+@keyframes obSlideIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.ob-dots{display:flex;gap:6px;margin-bottom:2px;}
+.ob-dot{width:6px;height:6px;border-radius:50%;background:var(--border);transition:all .25s;}
+.ob-dot.active{background:var(--accent);width:18px;border-radius:4px;}
+
+/* TOP BAR PROFILE CHIP */
+.tb-profile{display:flex;align-items:center;gap:9px;min-width:0;flex:1;overflow:hidden;}
+.tb-avatar{width:38px;height:38px;border-radius:50%;background:var(--stat-bg);border:1.5px solid var(--border);flex-shrink:0;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:17px;}
+.tb-avatar img{width:100%;height:100%;object-fit:cover;}
+.tb-profile-text{display:flex;flex-direction:column;min-width:0;line-height:1.3;}
+.tb-name{font-size:13.5px;font-weight:800;color:var(--text);white-space:normal;word-break:break-word;}
+.tb-quote{font-size:9.5px;font-weight:600;color:var(--muted);white-space:normal;word-break:break-word;}
+
+/* SETTINGS PROFILE CARD */
+.settings-profile-card{display:flex;align-items:center;gap:12px;padding:14px;background:var(--stat-bg);border-radius:16px;margin-bottom:16px;}
+.sp-avatar-pick{width:60px;height:60px;border-radius:50%;background:var(--card-bg);border:1.5px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:24px;cursor:pointer;overflow:hidden;flex-shrink:0;color:var(--muted);transition:transform .15s;}
+.sp-avatar-pick:active{transform:scale(.94);}
+.sp-avatar-pick img{width:100%;height:100%;object-fit:cover;}
+.sp-info{flex:1;min-width:0;}
+.sp-name-input{width:100%;background:none;border:none;font-family:inherit;font-size:14px;font-weight:800;color:var(--text);padding:2px 0;}
+.sp-name-input:focus{outline:none;}
+.sp-hint{font-size:10px;color:var(--muted);font-weight:600;}
+.sp-danger-btn{width:100%;padding:12px;border-radius:14px;border:1.5px solid var(--red-dim);background:var(--red-dim);color:var(--red);font-family:inherit;font-size:13px;font-weight:800;cursor:pointer;margin-top:6px;}
+.sp-danger-btn:active{opacity:.75;}
 </style>
 </head>
 <body>
@@ -413,7 +477,14 @@ tbody tr:hover .hdel{display:inline;}
   <!-- MONTHLY -->
   <div class="page" id="page-monthly">
     <div class="top-bar" style="position:sticky;top:0;z-index:50;">
-      <div class="top-bar-title">📅 Monthly</div>
+      <div class="tb-profile" id="tbProfile" style="display:none;">
+        <div class="tb-avatar" id="tbAvatar">🙂</div>
+        <div class="tb-profile-text">
+          <span class="tb-name" id="tbName"></span>
+          <span class="tb-quote" id="tbQuote"></span>
+        </div>
+      </div>
+      <div class="top-bar-title" id="tbTitleFallback">📅 Monthly</div>
       <div style="display:flex;gap:8px;">
         <button class="icon-btn" onclick="openShare()">📤</button>
         <button class="icon-btn" onclick="openTheme()">🎨</button>
@@ -437,18 +508,18 @@ tbody tr:hover .hdel{display:inline;}
       <span style="font-size:14px;font-weight:700;" id="monthLabel"></span>
       <button class="wnav-btn" onclick="chMonth(1)">›</button>
     </div>
-    <div class="table-outer" id="mainTableWrap"><table id="mainTable"></table></div>
-    <!-- Mobile: week-by-week view -->
+    <div id="mainTableWrap" class="table-outer"><table id="mainTable"></table></div>
+    <!-- Mobile: week-by-week -->
     <div id="mobileMonthTable" style="display:none;">
-      <div class="mob-week-nav">
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:3px 8px;background:var(--bg);">
         <button class="wnav-btn" onclick="chMobWeek(-1)">‹</button>
-        <span class="mob-week-label" id="mobWeekLabel"></span>
+        <span style="font-size:12px;font-weight:700;color:var(--text);" id="mobWeekLabel"></span>
         <button class="wnav-btn" onclick="chMobWeek(1)">›</button>
       </div>
-      <div class="table-outer"><table id="mobWeekTable"></table></div>
+      <div class="table-outer" style="overflow-x:auto;width:100%;"><table id="mobWeekTable"></table></div>
     </div>
     <div class="add-btn-bar"><button onclick="openModal()">+ Add New Habit</button></div>
-    <div style="height:8px;"></div>
+    <div style="height:6px;"></div>
   </div>
 
   <!-- WEEKLY -->
@@ -499,30 +570,20 @@ tbody tr:hover .hdel{display:inline;}
       </div>
     </div>
     <div class="progress-inner" id="progressInner"></div>
-  </div>
 
-  <!-- FOOTER -->
-  <div class="page" id="page-footer" style="flex-shrink:0;">
-    <div style="background:var(--bg);border-top:2px solid var(--accent-dim);padding:48px 24px 56px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;">
-      <div style="display:flex;align-items:center;gap:12px;width:100%;max-width:280px;">
-        <div style="flex:1;height:1px;background:var(--border);"></div>
-        <span style="font-size:9px;font-weight:700;color:var(--muted);letter-spacing:2px;text-transform:uppercase;">Developer</span>
-        <div style="flex:1;height:1px;background:var(--border);"></div>
-      </div>
-      <div style="font-size:20px;font-weight:900;color:var(--text);letter-spacing:1px;">MOHAMED HALAWA</div>
-      <a href="https://www.instagram.com/mohamed_hany_halawa?igsh=NDB1OHpodnp6MGNj" target="_blank" rel="noopener"
-        style="display:inline-flex;align-items:center;gap:8px;text-decoration:none;padding:10px 20px;border:1px solid var(--border);border-radius:14px;background:var(--card-bg);transition:all .2s;"
-        onmouseover="this.style.borderColor='var(--accent)';this.style.background='var(--accent-dim)'"
-        onmouseout="this.style.borderColor='var(--border)';this.style.background='var(--card-bg)'">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--muted)"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-        <span style="font-size:12px;font-weight:700;color:var(--muted);">@mohamed_hany_halawa</span>
-      </a>
-      <div style="margin-top:8px;padding-top:16px;border-top:1px solid var(--border);width:100%;max-width:280px;">
-     <div style="font-size:12px;font-weight:700;color:var(--text);">© 2026 HabitLog</div>
-        <div style="font-size:10px;color:var(--muted);margin-top:4px;">All rights reserved</div>
+    <!-- FOOTER -->
+    <div id="page-footer">
+      <div style="background:var(--bg);border-top:1px solid var(--border);padding:28px 16px 44px;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;">
+        <a href="https://www.instagram.com/mohamed_hany_halawa?igsh=NDB1OHpodnp6MGNj" target="_blank" rel="noopener"
+          style="display:inline-flex;align-items:center;gap:8px;text-decoration:none;padding:9px 18px;border:1px solid var(--border);border-radius:12px;background:var(--card-bg);transition:all .2s;"
+          onmouseover="this.style.borderColor='var(--accent)';this.style.background='var(--accent-dim)'"
+          onmouseout="this.style.borderColor='var(--border)';this.style.background='var(--card-bg)'">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--muted)"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          <span style="font-size:12px;font-weight:700;color:var(--muted);">@mohamed_hany_halawa</span>
+        </a>
+        <div style="font-size:11px;font-weight:700;color:var(--muted);">© 2026 HabitLog · All rights reserved</div>
       </div>
     </div>
-    <div style="background:var(--bg);height:20px;"></div>
   </div>
 
 </div>
@@ -579,8 +640,19 @@ tbody tr:hover .hdel{display:inline;}
 <div class="t-overlay" id="settingsOverlay">
   <div class="t-panel">
     <h3>⚙️ Settings</h3>
+    <div class="settings-section-lbl" style="margin-bottom:8px;">Profile</div>
+    <div class="settings-profile-card">
+      <div class="sp-avatar-pick" id="spAvatarPick" onclick="document.getElementById('spAvatarInput').click()">🙂</div>
+      <input type="file" id="spAvatarInput" accept="image/*" style="display:none;" onchange="spPickAvatar(this)">
+      <div class="sp-info">
+        <input type="text" class="sp-name-input" id="spNameInput" placeholder="Your name" maxlength="20" oninput="spSaveName(this.value)">
+        <div class="sp-hint">Tap the picture to change it</div>
+      </div>
+    </div>
     <div class="settings-section-lbl" style="margin-bottom:8px;">Habits</div>
     <div class="habit-settings-card" id="habitSettingsList"></div>
+    <div class="settings-section-lbl" style="margin-bottom:8px;margin-top:16px;color:var(--red);">Danger Zone</div>
+    <button class="sp-danger-btn" onclick="resetAllData()">🗑️ Delete All Data & Reset</button>
     <button class="t-close" style="margin-top:16px;" onclick="closeSettings()">Done ✓</button>
   </div>
 </div>
@@ -645,6 +717,51 @@ tbody tr:hover .hdel{display:inline;}
 
 <div class="copied-toast" id="copiedToast">✓ Done!</div>
 
+<!-- ONBOARDING -->
+<div class="ob-overlay" id="obOverlay">
+  <div class="ob-card">
+    <div class="ob-step active" id="obStepWelcome">
+      <div class="ob-emoji">👋</div>
+      <div class="ob-title">Welcome to HabitLog</div>
+      <div class="ob-sub">Let's set up your profile before you get started.</div>
+      <button class="ob-btn" onclick="obGoto('info')">Get Started</button>
+    </div>
+    <div class="ob-step" id="obStepInfo">
+      <div class="ob-dots"><div class="ob-dot active"></div><div class="ob-dot"></div></div>
+      <div class="ob-avatar-pick" id="obAvatarPick" onclick="document.getElementById('obAvatarInput').click()">📷</div>
+      <input type="file" id="obAvatarInput" accept="image/*" style="display:none;" onchange="obPickAvatar(this)">
+      <div class="ob-avatar-hint" id="obAvatarHint">Tap to add a profile picture</div>
+      <div class="ob-presets-toggle" onclick="obTogglePresets()" id="obPresetsToggle">Choose an avatar instead</div>
+      <div class="ob-presets" id="obPresets"></div>
+      <div class="ob-fields">
+        <div class="ob-row2">
+          <div style="flex:1;display:flex;flex-direction:column;gap:4px;">
+            <span class="ob-lbl">First Name</span>
+            <input type="text" class="ob-input" id="obNameInput" placeholder="First name" maxlength="20" oninput="obValidate()">
+          </div>
+          <div style="flex:1;display:flex;flex-direction:column;gap:4px;">
+            <span class="ob-lbl">Last Name</span>
+            <input type="text" class="ob-input" id="obLastNameInput" placeholder="Last name" maxlength="20" oninput="obValidate()">
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:4px;align-items:flex-start;">
+          <span class="ob-lbl">Age</span>
+          <input type="number" class="ob-input" id="obAgeInput" placeholder="Your age" min="1" max="120" oninput="obValidate()">
+        </div>
+        <div style="display:flex;flex-direction:column;gap:6px;align-items:flex-start;width:100%;">
+          <span class="ob-lbl">Gender</span>
+          <div class="ob-gender-row" id="obGenderRow">
+            <button type="button" class="ob-gender-btn" data-g="male" onclick="obPickGender('male')">Male</button>
+            <button type="button" class="ob-gender-btn" data-g="female" onclick="obPickGender('female')">Female</button>
+            <button type="button" class="ob-gender-btn" data-g="na" onclick="obPickGender('na')">Prefer not to say</button>
+          </div>
+        </div>
+      </div>
+      <button class="ob-btn" id="obFinishBtn" disabled onclick="obFinish()">Let's get started</button>
+    </div>
+  </div>
+</div>
+
 <script>
 // ===== CONSTANTS =====
 const MN=['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -654,6 +771,9 @@ const DFULL=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturd
 
 // Emoji list (no duplicates)
 const EM=['🕌','🙏','💪','📚','🏃','🧘','💧','🍎','😴','✍️','🎯','🧹','💊','🚫','🎸','🌅','🏋️','🥗','🧠','❤️','🌿','⚡','🚶','📖','☀️','🌙','🛌','🍵','🥤','🎵','💻','🏊','🚴','🧪','🌍','✨','🦁','🐉','🎨','🏆'];
+
+// Motivational quotes shown next to the user's name (randomly picked each load)
+const QUOTES=['Keep going','One day at a time','Small steps, big change','You showed up today','Progress over perfection','Discipline beats motivation','Stay consistent','Trust the process','Every rep counts','Be better than yesterday','Push through it','You are capable','Build the habit, not the excuse','Consistency is key','Never miss twice','Your future self is watching','Do it for you','Show up anyway','Momentum starts now','Grow a little every day','No zero days','Habits shape destiny','Keep the streak alive','Focus on today','Win the morning','Stay the course','Effort compounds','Chase progress, not perfect','Own your routine','Make it count','Rise and grind','Just start','Stay hungry, stay humble','You got this','One habit at a time','Strong mind, strong life','Small wins matter','Discipline is freedom','Be relentless','Level up daily','Show up, stay consistent','Success is built daily','Believe in the process','Stay committed','Keep pushing forward','You are what you repeat','Steady wins the race','Turn habits into identity','Never settle','Do the work','Better every day','Stay focused','Fuel your goals','Keep climbing','Progress not perfection','Habits build character','You define your days','Stay driven','Choose discipline','Build momentum','Aim higher','Stay unstoppable','Your effort matters','Keep the fire burning','Rise above excuses','Consistency creates results','Every day is a chance','Stay sharp','Work in silence','Let results speak','Keep grinding','Own your growth','Discipline over comfort','Stay patient, stay strong','Small habits, big wins','Never stop improving','Stay grounded','Chase your goals','Keep it simple, stay consistent','Your habits, your future','Stay determined','Push your limits','Build the life you want','Stay true to your goals','Keep showing up','Progress is progress','Stay strong today','Fuel today, win tomorrow','Discipline creates freedom','Stay focused on you','Keep your promise to yourself','One habit, one day','Stay consistent, stay winning','Your journey, your pace','Keep building','Stay unstoppable today','Growth takes time','Stay in the game','Keep your streak going','You are your only competition','Stay dedicated','Habits over hype','Stay grounded, stay growing','Keep moving forward','Small steps every day','Stay focused on the goal','Your consistency defines you','Keep the momentum','Discipline is the bridge','Stay committed to growth','Every day counts','Stay patient with yourself','Build habits, build character','Keep your eyes on the goal','Stay strong, stay steady','Progress happens daily','Keep your word to yourself','Stay consistent no matter what','You are building something great','Keep at it','Stay focused, stay humble','Growth is a daily choice','Stay the course today','Keep your habits alive','You are doing great','Stay driven every day','Discipline fuels dreams','Keep your fire lit','Stay consistent, stay proud','Your habits define your future','Keep working quietly','Stay grounded in your goals','Every small step counts','Stay focused on progress','Keep your promise','You are stronger than yesterday','Stay steady, stay winning','Build discipline daily','Keep your routine strong','Stay committed today','Progress is a habit','Keep chasing growth','Stay proud of your effort','Your consistency is your power','Keep the streak going strong','Stay focused, stay grounded','Discipline is your superpower','Keep building your best self','Stay determined today','Your habits shape you','Keep growing steadily','Stay strong in your routine','Progress takes patience','Keep your goals close','Stay consistent, stay true','Your effort adds up','Keep pushing your limits','Stay focused on your why','Discipline over motivation','Keep your momentum alive','Stay proud of small wins','Your journey matters','Keep showing up daily','Stay grounded, stay driven','Progress is built daily','Keep your standards high','Stay consistent with yourself','Your habits are your power','Keep moving, stay strong','Stay focused on the process','Discipline builds freedom','Keep your goals alive','Stay proud of your progress','Your consistency wins','Keep growing every day','Stay strong, stay focused','Progress over comfort','Keep your habits sacred','Stay committed to yourself','Your small steps matter','Keep the discipline strong','Stay focused, keep going','Growth never stops','Keep your streak alive today','Stay proud, stay driven','Your habits build your life','Keep working on yourself','Stay strong through it all','Keep your eyes forward','Stay proud of how far you came','Your discipline inspires you','Keep the habit sacred','Stay focused on your growth','Progress lives in repetition','Keep your fire alive today','Stay steady, stay committed','Your best is still ahead','Keep choosing yourself','Stay consistent, watch it grow','Discipline today, freedom tomorrow','Keep building your legacy'];
 
 const COLOR_TARGETS=[
   {id:'--accent',label:'Accent'},
@@ -715,6 +835,8 @@ let vy=now.getFullYear(),vm=now.getMonth();
 let weekOffset=0;
 let curPage='monthly';
 let curTheme=parseInt(localStorage.getItem('hgt_theme')||'0');
+let profile=JSON.parse(localStorage.getItem('hgt_profile')||'null');
+let obAvatarData=null;
 
 // Color picker state
 let curColorTarget='--accent';
@@ -725,12 +847,182 @@ function sv(){
   localStorage.setItem('hgt_c',JSON.stringify(checks));
   localStorage.setItem('hgt_cg',JSON.stringify(collapsedGroups));
 }
+
+// ===== PROFILE / ONBOARDING =====
+const PRESET_AVATARS=['🙂','😎','🦁','🐼','🐧','🦊','🐸','🐨','🐯','🦉','🐺','🐰','🌵','🍁','⭐','🌙','🔥','⚡','🌊','🍀','🎯','🚀','🦄','🐲'];
+let obSelectedGender=null;
+let obSelectedPreset=null;
+
+function saveProfile(){localStorage.setItem('hgt_profile',JSON.stringify(profile));}
+
+function checkOnboarding(){
+  if(!profile||!profile.name){
+    const ov=document.getElementById('obOverlay');
+    ov.classList.add('open');
+    renderObPresets();
+    requestAnimationFrame(()=>requestAnimationFrame(()=>ov.classList.add('show')));
+  } else {
+    renderProfileUI();
+  }
+}
+
+function renderObPresets(){
+  const el=document.getElementById('obPresets');
+  el.innerHTML=PRESET_AVATARS.map(em=>`<div class="ob-preset-avatar" onclick="obPickPreset('${em}')">${em}</div>`).join('');
+}
+
+function obTogglePresets(){
+  const el=document.getElementById('obPresets');
+  el.classList.toggle('open');
+}
+
+function obPickPreset(em){
+  obSelectedPreset=em;
+  obAvatarData=null;
+  document.getElementById('obAvatarPick').innerHTML=em;
+  document.getElementById('obAvatarPick').classList.add('has-img');
+  document.querySelectorAll('.ob-preset-avatar').forEach(el=>el.classList.toggle('sel',el.textContent===em));
+  obValidate();
+}
+
+function obGoto(step){
+  const cur=document.querySelector('.ob-step.active');
+  const next=document.getElementById('obStep'+step.charAt(0).toUpperCase()+step.slice(1));
+  if(cur)cur.classList.remove('active');
+  next.classList.add('active');
+}
+
+function obPickAvatar(input){
+  const file=input.files&&input.files[0];
+  if(!file)return;
+  const reader=new FileReader();
+  reader.onload=e=>{
+    obAvatarData=e.target.result;
+    obSelectedPreset=null;
+    document.querySelectorAll('.ob-preset-avatar').forEach(el=>el.classList.remove('sel'));
+    document.getElementById('obAvatarPick').innerHTML=`<img src="${obAvatarData}">`;
+    document.getElementById('obAvatarPick').classList.add('has-img');
+    obValidate();
+  };
+  reader.readAsDataURL(file);
+}
+
+function obPickGender(g){
+  obSelectedGender=g;
+  document.querySelectorAll('#obGenderRow .ob-gender-btn').forEach(b=>b.classList.toggle('sel',b.dataset.g===g));
+  obValidate();
+}
+
+function obValidate(){
+  const first=document.getElementById('obNameInput').value.trim();
+  const last=document.getElementById('obLastNameInput').value.trim();
+  const age=document.getElementById('obAgeInput').value;
+  const hasAvatar=!!(obAvatarData||obSelectedPreset);
+  const ok=first.length>0&&last.length>0&&age>0&&obSelectedGender&&hasAvatar;
+  document.getElementById('obFinishBtn').disabled=!ok;
+}
+
+function obFinish(){
+  const first=document.getElementById('obNameInput').value.trim();
+  const last=document.getElementById('obLastNameInput').value.trim();
+  const age=document.getElementById('obAgeInput').value;
+  profile={
+    name:first,
+    lastName:last,
+    age:age,
+    gender:obSelectedGender,
+    avatar:obAvatarData||null,
+    avatarEmoji:obAvatarData?null:obSelectedPreset,
+    quote:QUOTES[Math.floor(Math.random()*QUOTES.length)]
+  };
+  saveProfile();
+  const ov=document.getElementById('obOverlay');
+  ov.classList.remove('show');
+  setTimeout(()=>ov.classList.remove('open'),350);
+  renderProfileUI();
+}
+
+function profileAvatarHTML(size){
+  if(!profile)return'🙂';
+  if(profile.avatar)return`<img src="${profile.avatar}">`;
+  if(profile.avatarEmoji)return profile.avatarEmoji;
+  return'🙂';
+}
+
+function renderProfileUI(){
+  if(!profile||!profile.name)return;
+  const tb=document.getElementById('tbProfile');
+  const fb=document.getElementById('tbTitleFallback');
+  const fullName=profile.name+(profile.lastName?' '+profile.lastName:'');
+  if(tb&&fb){
+    tb.style.display='flex';
+    fb.style.display='none';
+    document.getElementById('tbName').textContent=fullName;
+    document.getElementById('tbQuote').textContent=(profile.quote||QUOTES[0])+', '+profile.name;
+    document.getElementById('tbAvatar').innerHTML=profileAvatarHTML();
+  }
+  const sp=document.getElementById('spAvatarPick');
+  const spName=document.getElementById('spNameInput');
+  if(sp&&spName){
+    sp.innerHTML=profileAvatarHTML();
+    spName.value=fullName;
+  }
+}
+
+function spPickAvatar(input){
+  const file=input.files&&input.files[0];
+  if(!file)return;
+  const reader=new FileReader();
+  reader.onload=e=>{
+    profile.avatar=e.target.result;
+    profile.avatarEmoji=null;
+    saveProfile();
+    renderProfileUI();
+  };
+  reader.readAsDataURL(file);
+}
+
+function spSaveName(val){
+  const parts=val.trim().split(/\s+/).filter(Boolean);
+  if(!profile)profile={};
+  profile.name=parts[0]||'';
+  profile.lastName=parts.slice(1).join(' ')||'';
+  saveProfile();
+  const tbName=document.getElementById('tbName');
+  const tbQuote=document.getElementById('tbQuote');
+  if(tbName)tbName.textContent=(profile.name+(profile.lastName?' '+profile.lastName:''));
+  if(tbQuote)tbQuote.textContent=(profile.quote||QUOTES[0])+', '+profile.name;
+}
+
+function resetAllData(){
+  if(!confirm('This will permanently delete all your habits, progress, and profile data. This cannot be undone. Continue?'))return;
+  localStorage.removeItem('hgt_h');
+  localStorage.removeItem('hgt_c');
+  localStorage.removeItem('hgt_cg');
+  localStorage.removeItem('hgt_theme');
+  localStorage.removeItem('hgt_custom');
+  localStorage.removeItem('hgt_profile');
+  location.reload();
+}
+
 function k(id,y,m,d){return`${id}_${y}_${m}_${d}`;}
 function daysIn(y,m){return new Date(y,m+1,0).getDate();}
 
 function toggle(id,y,m,d){checks[k(id,y,m,d)]=!checks[k(id,y,m,d)];sv();renderAll();}
 function toggleSub(gid,si,y,m,d){const key=`${gid}_sub${si}_${y}_${m}_${d}`;checks[key]=!checks[key];sv();renderAll();}
-function toggleCollapse(id){collapsedGroups[id]=!collapsedGroups[id];sv();renderAll();}
+function toggleCollapse(id){
+  collapsedGroups[id]=!collapsedGroups[id];
+  sv();
+  const isCol=collapsedGroups[id];
+  // Animate arrows in all tables
+  document.querySelectorAll(`[data-arr="${id}"]`).forEach(el=>{
+    el.classList.toggle('collapsed',isCol);
+  });
+  // Show/hide sub-rows in all tables
+  document.querySelectorAll(`[data-sub="${id}"]`).forEach(tr=>{
+    tr.style.display=isCol?'none':'';
+  });
+}
 
 // STREAK: for negative = consecutive past days NOT checked (clean). For positive/group = consecutive days done.
 function streak(id){
@@ -761,7 +1053,8 @@ function streak(id){
   } else if(hab.type==='group'){
     for(let i=0;i<730;i++){
       const y=start.getFullYear(),m=start.getMonth(),day=start.getDate();
-      const good=(hab.subs||[]).some((_,si)=>checks[`${id}_sub${si}_${y}_${m}_${day}`]);
+      const subs=hab.subs||[];
+      const good=subs.length>0&&subs.every((_,si)=>checks[`${id}_sub${si}_${y}_${m}_${day}`]);
       if(good)s++; else break;
       start.setDate(start.getDate()-1);
     }
@@ -775,8 +1068,18 @@ function streak(id){
   return s;
 }
 
+function subStreak(habId,subIdx){
+  const start=new Date(now);
+  let s=0;
+  for(let i=0;i<730;i++){
+    const y=start.getFullYear(),m=start.getMonth(),day=start.getDate();
+    if(!!checks[`${habId}_sub${subIdx}_${y}_${m}_${day}`])s++;else break;
+    start.setDate(start.getDate()-1);
+  }
+  return s;
+}
 function isHabDone(hab,y,m,d){
-  if(hab.type==='group') return (hab.subs||[]).some((_,i)=>checks[`${hab.id}_sub${i}_${y}_${m}_${d}`]);
+  if(hab.type==='group'){const s=hab.subs||[];return s.length>0&&s.every((_,i)=>checks[`${hab.id}_sub${i}_${y}_${m}_${d}`]);}
   if(hab.type==='negative') return !checks[k(hab.id,y,m,d)];
   return !!checks[k(hab.id,y,m,d)];
 }
@@ -876,6 +1179,7 @@ document.getElementById('tOverlay').addEventListener('click',e=>{if(e.target===d
 
 function openSettings(){
   renderSettings();
+  renderProfileUI();
   document.getElementById('settingsOverlay').classList.add('open');
 }
 function closeSettings(){document.getElementById('settingsOverlay').classList.remove('open');}
@@ -1054,34 +1358,31 @@ function renderMonthly(){
       const collapsed=isGrp&&collapsedGroups[hab.id];
 
       if(isGrp){
-        // Group header — same accent color as rest
+        const grpStr=str;
         h+=`<tr class="group-header-row"><td class="c-habit"><div class="group-name-cell" onclick="toggleCollapse('${hab.id}')">
           <span style="font-size:13px">${hab.emoji}</span>
-          <span class="group-label">${hab.name}</span>
-          <span class="group-pct">${st.pct}%</span>
-          <span class="group-toggle">${collapsed?'▶':'▼'}</span>
+          <span class="group-label">${hab.name}${grpStr>1?' 🔥'+grpStr:''}</span>
+          <span class="group-toggle${collapsed?' collapsed':''}" data-arr="${hab.id}">›</span>
         </div></td>`;
         for(let d=1;d<=days;d++){
           const isFut=isCur&&d>td;
-          const doneSubs=isFut?0:groupSubDone(hab,y,m,d);
-          const total=(hab.subs||[]).length;
-          const allDone=!isFut&&total>0&&doneSubs===total;
-          h+=`<td style="padding:2px"><div class="group-ck${allDone?' all-done':''}">${isFut?'':allDone?'✓':doneSubs>0?doneSubs:''}</div></td>`;
+          const allDone=!isFut&&isHabDone(hab,y,m,d);
+          h+=`<td style="padding:2px"><div class="ck${allDone?' done':''}" style="cursor:default">${isFut?'':allDone?'✓':''}</div></td>`;
         }
         h+=`<td style="font-size:10px;font-weight:700;color:var(--accent);text-align:center">${st.done}</td>
             <td class="progcell"><div class="minibar"><div class="minibar-fill" style="width:${st.pct}%"></div></div><div class="minipct">${st.pct}%</div></td></tr>`;
-        if(!collapsed){
-          (hab.subs||[]).forEach((sub,si)=>{
-            h+=`<tr class="sub-row"><td class="c-habit"><div class="hci" style="padding-left:6px"><span style="font-size:10px;color:var(--muted)">└</span><span class="hname" style="font-size:10px;color:var(--muted)">${sub}</span></div></td>`;
-            for(let d=1;d<=days;d++){
-              const isFut=isCur&&d>td;
-              const key=`${hab.id}_sub${si}_${y}_${m}_${d}`;
-              const done=!isFut&&checks[key];
-              h+=`<td style="padding:1px"><div class="sub-ck${done?' done':''}${isFut?' fut':''}" ${!isFut?`onclick="toggleSub('${hab.id}',${si},${y},${m},${d})"`:''}">${done?'✓':''}</div></td>`;
-            }
-            h+='<td></td><td></td></tr>';
-          });
-        }
+        (hab.subs||[]).forEach((sub,si)=>{
+          const sStr=subStreak(hab.id,si);
+          h+=`<tr class="sub-row" data-sub="${hab.id}"${collapsed?' style="display:none"':''}><td class="c-habit"><div class="hci" style="padding-left:8px"><span style="font-size:9px;color:var(--border)">└</span><span class="hname">${sub}${sStr>1?' 🔥'+sStr:''}</span></div></td>`;
+          for(let d=1;d<=days;d++){
+            const isFut=isCur&&d>td;
+            const key=`${hab.id}_sub${si}_${y}_${m}_${d}`;
+            const done=!isFut&&checks[key];
+            const isTd2=isCur&&d===td;
+            h+=`<td style="padding:2px"><div class="ck${done?' done':''}${isFut?' fut':''}${isTd2?' tc':''}" ${!isFut?`onclick="toggleSub('${hab.id}',${si},${y},${m},${d})"`:''}">${done?'✓':''}</div></td>`;
+          }
+          h+='<td></td><td></td></tr>';
+        });
       } else {
         h+=`<tr class="${isNeg?'neg-row':''}"><td class="c-habit"><div class="hci">
           <span class="hemoji">${hab.emoji}</span>
@@ -1113,88 +1414,77 @@ function renderMonthly(){
   });
   h+='</tbody>';
   document.getElementById('mainTable').innerHTML=h;
-  if(isCur){setTimeout(()=>{const w=document.querySelector('#mainTableWrap');if(w)w.scrollLeft=Math.max(0,140+(td-1)*28-w.clientWidth/2);},80);}
-  renderMonthlyMobile();
+  if(isCur){setTimeout(()=>{const w=document.getElementById('mainTableWrap');if(w)w.scrollLeft=Math.max(0,130+(td-1)*26-w.clientWidth/2);},80);}
+  initMobWeek();
 }
 function goMonth(m){vm=m;renderMonthly();}
 function chMonth(dir){vm+=dir;if(vm<0){vm=11;vy--;}if(vm>11){vm=0;vy++;}renderMonthly();}
 
-// ===== MOBILE WEEK VIEW (inside Monthly page) =====
+// ===== MOBILE WEEK VIEW =====
 let mobWeekOffset=0;
-function chMobWeek(dir){mobWeekOffset+=dir;renderMobWeek();}
-
+function chMobWeek(dir){
+  const days=daysIn(vy,vm);
+  const totalWeeks=Math.ceil(days/7);
+  mobWeekOffset+=dir;
+  if(mobWeekOffset<0)mobWeekOffset=0;
+  if(mobWeekOffset>=totalWeeks)mobWeekOffset=totalWeeks-1;
+  renderMobWeek();
+}
 function renderMobWeek(){
   const y=vy,m=vm,days=daysIn(y,m);
   const isCur=y===now.getFullYear()&&m===now.getMonth();
   const td=now.getDate();
-
-  // Compute which week of the month to show
-  // Default to current week if same month/year
   const totalWeeks=Math.ceil(days/7);
-  // clamp mobWeekOffset
   if(mobWeekOffset<0)mobWeekOffset=0;
   if(mobWeekOffset>=totalWeeks)mobWeekOffset=totalWeeks-1;
-
   const startDay=mobWeekOffset*7+1;
   const endDay=Math.min(startDay+6,days);
   const weekDays=[];
   for(let d=startDay;d<=endDay;d++) weekDays.push(d);
-
-  document.getElementById('mobWeekLabel').textContent=
-    `${MN[m]} W${mobWeekOffset+1} (${startDay}–${endDay})`;
-
-  // Build table same as desktop but only for these 7 days
+  const lbl=document.getElementById('mobWeekLabel');
+  if(lbl) lbl.textContent=`W${mobWeekOffset+1}  ${startDay}–${endDay} ${MN[m].slice(0,3)}`;
   let h='<thead><tr><th class="c-habit week-th">Habits</th>';
   weekDays.forEach(d=>{
-    const dt=new Date(y,m,d);
-    const isTd=isCur&&d===td;
+    const dt=new Date(y,m,d),isTd=isCur&&d===td;
     h+=`<th class="${isTd?'t-head':''}"><span class="day-name">${DN[dt.getDay()]}</span><span class="day-num">${d}</span></th>`;
   });
-  h+='<th class="week-th" style="min-width:32px">✓</th></tr></thead><tbody>';
-
+  h+='<th class="week-th" style="min-width:28px;font-size:9px;">✓</th></tr></thead><tbody>';
   if(habits.length===0){
-    h+=`<tr><td class="c-habit"></td><td colspan="${weekDays.length+1}" class="empty-td">No habits yet!</td></tr>`;
+    h+=`<tr><td class="c-habit"></td><td colspan="${weekDays.length+1}" class="empty-td" style="padding:16px;font-size:12px">No habits yet!<br>Tap "+ Add New Habit" 🎯</td></tr>`;
   } else {
     habits.forEach(hab=>{
       const st=monthStats(hab.id,y,m),str=streak(hab.id);
-      const isNeg=hab.type==='negative';
-      const isGrp=hab.type==='group';
+      const isNeg=hab.type==='negative',isGrp=hab.type==='group';
       const collapsed=isGrp&&collapsedGroups[hab.id];
-
       if(isGrp){
         h+=`<tr class="group-header-row"><td class="c-habit"><div class="group-name-cell" onclick="toggleCollapse('${hab.id}')">
-          <span style="font-size:12px">${hab.emoji}</span>
-          <span class="group-label">${hab.name}</span>
-          <span class="group-toggle">${collapsed?'▶':'▼'}</span>
+          <span style="font-size:11px">${hab.emoji}</span>
+          <span class="group-label" style="font-size:9px">${hab.name}</span>
+          <span class="group-toggle${collapsed?' collapsed':''}" data-arr="${hab.id}">›</span>
         </div></td>`;
         weekDays.forEach(d=>{
           const isFut=isCur&&d>td;
-          const doneSubs=isFut?0:groupSubDone(hab,y,m,d);
-          const total=(hab.subs||[]).length;
-          const allDone=!isFut&&total>0&&doneSubs===total;
-          h+=`<td><div class="group-ck${allDone?' all-done':''}">${isFut?'':allDone?'✓':doneSubs>0?doneSubs:''}</div></td>`;
+          const allDone=!isFut&&isHabDone(hab,y,m,d);
+          h+=`<td><div class="ck${allDone?' done':''}" style="cursor:default">${isFut?'':allDone?'✓':''}</div></td>`;
         });
-        h+=`<td style="font-size:10px;font-weight:700;color:var(--accent);text-align:center">${st.done}</td></tr>`;
-        if(!collapsed){
-          (hab.subs||[]).forEach((sub,si)=>{
-            h+=`<tr class="sub-row"><td class="c-habit"><div class="hci" style="padding-left:6px"><span style="font-size:9px;color:var(--muted)">└</span><span class="hname" style="font-size:9px;color:var(--muted)">${sub}</span></div></td>`;
-            weekDays.forEach(d=>{
-              const isFut=isCur&&d>td;
-              const key=`${hab.id}_sub${si}_${y}_${m}_${d}`;
-              const done=!isFut&&checks[key];
-              h+=`<td><div class="sub-ck${done?' done':''}${isFut?' fut':''}" ${!isFut?`onclick="toggleSub('${hab.id}',${si},${y},${m},${d})"`:''}">${done?'✓':''}</div></td>`;
-            });
-            h+='<td></td></tr>';
+        h+=`<td style="font-size:9px;font-weight:700;color:var(--accent);text-align:center">${st.done}</td></tr>`;
+        (hab.subs||[]).forEach((sub,si)=>{
+          const sStr=subStreak(hab.id,si);
+          h+=`<tr class="sub-row" data-sub="${hab.id}"${collapsed?' style="display:none"':''}><td class="c-habit"><div class="hci" style="padding-left:6px"><span style="font-size:8px;color:var(--border)">└</span><span class="hname" style="font-size:8px">${sub}${sStr>1?' 🔥'+sStr:''}</span></div></td>`;
+          weekDays.forEach(d=>{
+            const isFut=isCur&&d>td,key=`${hab.id}_sub${si}_${y}_${m}_${d}`,done=!isFut&&checks[key];
+            const isTd2=isCur&&d===td;
+            h+=`<td><div class="ck${done?' done':''}${isFut?' fut':''}${isTd2?' tc':''}" ${!isFut?`onclick="toggleSub('${hab.id}',${si},${y},${m},${d})"`:''}">${done?'✓':''}</div></td>`;
           });
-        }
+          h+='<td></td></tr>';
+        });
       } else {
         h+=`<tr class="${isNeg?'neg-row':''}"><td class="c-habit"><div class="hci">
           <span class="hemoji">${hab.emoji}</span>
           <span class="hname">${hab.name}${isNeg?'<span class="neg-badge">✗</span>':''}${str>1?' 🔥'+str:''}</span>
         </div></td>`;
         weekDays.forEach(d=>{
-          const isTd=isCur&&d===td,isFut=isCur&&d>td;
-          const raw=checks[k(hab.id,y,m,d)];
+          const isTd=isCur&&d===td,isFut=isCur&&d>td,raw=checks[k(hab.id,y,m,d)];
           let cls='ck';
           if(isNeg){if(raw)cls+=' neg-done';if(isTd)cls+=' tc-neg';}
           else{if(raw)cls+=' done';if(isTd)cls+=' tc';}
@@ -1202,22 +1492,23 @@ function renderMobWeek(){
           const sym=isNeg?(raw?'✗':''):(raw?'✓':'');
           h+=`<td><div class="${cls}" ${!isFut?`onclick="toggle('${hab.id}',${y},${m},${d})"`:''}">${sym}</div></td>`;
         });
-        const doneColor=isNeg?'color:var(--red)':'color:var(--accent)';
-        h+=`<td style="font-size:10px;font-weight:700;${doneColor};text-align:center">${st.done}</td></tr>`;
+        const dc=isNeg?'color:var(--red)':'color:var(--accent)';
+        h+=`<td style="font-size:9px;font-weight:700;${dc};text-align:center">${st.done}</td></tr>`;
       }
+    });
+    [{label:'✓',fn:d=>habits.filter(h=>isHabDone(h,y,m,d)).length,cls:'pct-cell'}].forEach(sr=>{
+      h+=`<tr class="stats-row"><td class="c-habit"><div class="stat-cell" style="text-align:left;padding-left:4px">${sr.label}</div></td>`;
+      weekDays.forEach(d=>{const fut=isCur&&d>td;h+=`<td class="${sr.cls}"><div class="stat-cell">${fut?'':sr.fn(d)}</div></td>`;});
+      h+='<td></td></tr>';
     });
   }
   h+='</tbody>';
   document.getElementById('mobWeekTable').innerHTML=h;
 }
-
-function renderMonthlyMobile(){
-  // Reset to current week when entering monthly on mobile
+function initMobWeek(){
   if(window.innerWidth<=600){
-    const y=vy,m=vm;
-    const isCur=y===now.getFullYear()&&m===now.getMonth();
-    if(isCur) mobWeekOffset=Math.floor((now.getDate()-1)/7);
-    else mobWeekOffset=0;
+    const isCur=vy===now.getFullYear()&&vm===now.getMonth();
+    mobWeekOffset=isCur?Math.floor((now.getDate()-1)/7):0;
     renderMobWeek();
   }
 }
@@ -1271,15 +1562,19 @@ function renderWeekly(){
           const done=!isFut&&isHabDone(hab,y,m,d);
 
           if(isGrp){
+            const grpDone=!isFut&&isHabDone(hab,y,m,d);
             const subRows=(hab.subs||[]).map((sub,si)=>{
               const sd=!isFut&&checks[`${hab.id}_sub${si}_${y}_${m}_${d}`];
-              return`<div class="task-item ${sd?'done-task':''}" style="padding-left:30px" onclick="${!isFut?`toggleSub('${hab.id}',${si},${y},${m},${d})`:''}">
+              const sStr=subStreak(hab.id,si);
+              return`<div class="task-item ${sd?'done-task':''}${isToday?' today-task':''}" style="padding-left:28px" onclick="${!isFut?`toggleSub('${hab.id}',${si},${y},${m},${d})`:''}">
                 <div class="task-chk">${sd?'✓':''}</div>
-                <div class="task-nm" style="font-size:12px">${sub}</div>
+                <div class="task-nm" style="font-size:12px">${sub}${sStr>1?' 🔥'+sStr:''}</div>
               </div>`;
             }).join('');
-            return`<div class="task-item" style="background:var(--accent-dim);border-radius:10px;cursor:default">
-              <div class="task-nm"><b style="font-size:12px">${hab.emoji} ${hab.name}</b></div>
+            const grpStr=streak(hab.id);
+            return`<div class="task-item${grpDone?' done-task':''}${isToday?' today-task':''}" style="cursor:default;border-bottom:1px solid var(--border);border-radius:0;margin-bottom:0;padding-bottom:4px">
+              <div class="task-chk">${grpDone?'✓':''}</div>
+              <div class="task-nm"><b style="font-size:12px">${hab.emoji} ${hab.name}${grpStr>1?' 🔥'+grpStr:''}</b></div>
             </div>${subRows}`;
           }
           const cls='task-item'+(isNeg?' neg-task':'')+(isNeg&&raw?' neg-done-task':'')+((!isNeg&&done)?' done-task':'')+(isToday?' today-task':'');
@@ -1346,11 +1641,19 @@ function renderProgress(){
       const d=i+1;const done=isHabDone(hab,y,m,d);const fut=d>td;
       return`<div class="hm-dot" style="background:${done?accentColor:fut?'var(--bg)':'var(--border)'}"></div>`;
     }).join('');
+    const subStreakRows=isGrp?(hab.subs||[]).map((sub,si)=>{
+      const ss=subStreak(hab.id,si);
+      return`<div style="display:flex;align-items:center;gap:8px;padding:5px 0;border-top:1px solid var(--border)">
+        <span style="font-size:10px;color:var(--border)">└</span>
+        <span style="font-size:12px;color:var(--text);flex:1">${sub}</span>
+        ${ss>0?`<span style="font-size:11px;font-weight:700;color:${accentColor}">🔥${ss}</span>`:'<span style="font-size:10px;color:var(--muted)">—</span>'}
+      </div>`;
+    }).join(''):'';
     return`<div class="habit-detail-card ${isNeg?'neg-card':''}">
       <div class="hd-top">
         <div class="hd-emoji">${hab.emoji}</div>
         <div class="hd-info">
-          <div class="hd-name">${hab.name}${isNeg?' <span style="font-size:9px;color:var(--red);background:var(--red-dim);padding:1px 6px;border-radius:5px">AVOID</span>':''}${isGrp?' <span style="font-size:9px;color:var(--accent);background:var(--accent-dim);padding:1px 6px;border-radius:5px">GROUP</span>':''}</div>
+          <div class="hd-name">${hab.name}${isNeg?' <span style="font-size:9px;color:var(--red);background:var(--red-dim);padding:1px 6px;border-radius:5px">AVOID</span>':''}</div>
           <div class="hd-streak">${str>0?'🔥 '+str+' day streak':'No streak yet'}</div>
         </div>
         <div class="hd-pct">
@@ -1359,6 +1662,7 @@ function renderProgress(){
         </div>
       </div>
       <div class="heatmap">${dots}</div>
+      ${isGrp&&subStreakRows?`<div style="margin-bottom:10px;background:var(--stat-bg);border-radius:10px;padding:8px 10px">${subStreakRows}</div>`:''}
       <div class="hd-counters">
         <div class="hd-counter"><div class="hd-cval" style="color:${accentColor}">${st.done}</div><div class="hd-clbl">${isNeg?'Clean ✓':'Done ✓'}</div></div>
         <div class="hd-counter"><div class="hd-cval" style="color:var(--muted)">${st.lim-st.done}</div><div class="hd-clbl">${isNeg?'Slipped':'Missed'}</div></div>
@@ -1525,10 +1829,20 @@ function drawShareCanvas(){
     muted:cs.getPropertyValue('--muted').trim(),
     border:cs.getPropertyValue('--border').trim(),
   };
-  const DPR=2,CELL=26,HCOL=134,ROWH=28,HEADH=44,PAD=14,R=10;
-  const EXTRA_W=[40,64];
+  const DPR=2,CELL=28,HCOL=140,ROWH=30,HEADH=44,PAD=12,R=10,BOX=22;
+  const EXTRA_W=[40,60];
+
+  // Build flat row list (groups expand to header + sub-rows)
+  const rows=[];
+  habits.forEach(hab=>{
+    rows.push({hab,type:'main'});
+    if(hab.type==='group'){
+      (hab.subs||[]).forEach((sub,si)=>rows.push({hab,sub,si,type:'sub'}));
+    }
+  });
+
   const totalW=PAD*2+HCOL+days*CELL+EXTRA_W.reduce((a,b)=>a+b,0);
-  const totalH=PAD*2+HEADH+habits.length*ROWH+4;
+  const totalH=PAD*2+HEADH+rows.length*ROWH+4;
   const cv=document.getElementById('shareCanvas');
   cv.width=totalW*DPR;cv.height=totalH*DPR;
   cv.style.width=totalW+'px';cv.style.height=totalH+'px';
@@ -1552,37 +1866,59 @@ function drawShareCanvas(){
     ctx.fillText(lbl,ex+EXTRA_W[i]/2,PAD+22);ex+=EXTRA_W[i];
   });
   ctx.fillStyle=C.accent;ctx.font='700 11px Inter,sans-serif';ctx.textAlign='left';
-  ctx.fillText('Habits',PAD+10,PAD+26);
+  ctx.fillText('Habits',PAD+8,PAD+26);
   ctx.fillStyle=C.muted;ctx.font='600 9px Inter,sans-serif';ctx.textAlign='right';
   ctx.fillText(MN[m]+' '+y,totalW-PAD,PAD+14);
 
-  habits.forEach((hab,ri)=>{
+  rows.forEach((row,ri)=>{
     const ry=PAD+HEADH+ri*ROWH;
     rr(ctx,PAD,ry,totalW-PAD*2,ROWH,0,ri%2===0?C.surf:C.surf2);
+    const hab=row.hab;
     const isNeg=hab.type==='negative';
+    const isSub=row.type==='sub';
     const ac=isNeg?'#f25c5c':C.accent;
-    const str=streak(hab.id);
-    ctx.fillStyle=C.text;ctx.font='600 11px Inter,sans-serif';ctx.textAlign='left';
-    ctx.fillText(hab.emoji+' '+hab.name+(str>1?' 🔥'+str:''),PAD+8,ry+ROWH/2+4,HCOL-16);
-    for(let d=1;d<=days;d++){
-      const cx=sX+(d-1)*CELL+CELL/2,cy=ry+ROWH/2;
-      const done=isHabDone(hab,y,m,d);
-      const raw=checks[k(hab.id,y,m,d)];
-      const fut=isCur&&d>td;const BOX=15;
-      rr(ctx,cx-BOX/2,cy-BOX/2,BOX,BOX,4,done?C.accentDim:C.surf2);
-      if(done){ctx.fillStyle=ac;ctx.font='bold 10px Inter,sans-serif';ctx.textAlign='center';ctx.fillText('✓',cx,cy+4);}
-      else if(isNeg&&raw){ctx.fillStyle='#f25c5c';ctx.font='bold 10px Inter,sans-serif';ctx.textAlign='center';ctx.fillText('✗',cx,cy+4);}
-      if(fut){ctx.globalAlpha=0.18;rr(ctx,cx-BOX/2,cy-BOX/2,BOX,BOX,4,C.surf2);ctx.globalAlpha=1;}
+
+    if(isSub){
+      // Sub-habit row
+      const si=row.si,sub=row.sub;
+      const sStr=subStreak(hab.id,si);
+      ctx.fillStyle=C.muted;ctx.font='500 10px Inter,sans-serif';ctx.textAlign='left';
+      ctx.fillText('└ '+sub+(sStr>1?' 🔥'+sStr:''),PAD+18,ry+ROWH/2+4,HCOL-24);
+      for(let d=1;d<=days;d++){
+        const cx=sX+(d-1)*CELL+CELL/2,cy=ry+ROWH/2;
+        const key=`${hab.id}_sub${si}_${y}_${m}_${d}`;
+        const done=!!checks[key];
+        const fut=isCur&&d>td;
+        rr(ctx,cx-BOX/2,cy-BOX/2,BOX,BOX,8,done?C.accentDim:C.surf2);
+        if(done){ctx.fillStyle=C.accent;ctx.font='bold 11px Inter,sans-serif';ctx.textAlign='center';ctx.fillText('✓',cx,cy+4);}
+        if(fut){ctx.globalAlpha=0.2;rr(ctx,cx-BOX/2,cy-BOX/2,BOX,BOX,8,C.surf2);ctx.globalAlpha=1;}
+      }
+    } else {
+      // Main habit row
+      const str2=streak(hab.id);
+      const nameText=(isSub?'  ':'')+(hab.type==='group'?'▸ ':'')+hab.emoji+' '+hab.name+(str2>1?' 🔥'+str2:'');
+      ctx.fillStyle=C.text;ctx.font='600 11px Inter,sans-serif';ctx.textAlign='left';
+      ctx.fillText(nameText,PAD+6,ry+ROWH/2+4,HCOL-12);
+      for(let d=1;d<=days;d++){
+        const cx=sX+(d-1)*CELL+CELL/2,cy=ry+ROWH/2;
+        const done=isHabDone(hab,y,m,d);
+        const raw=checks[k(hab.id,y,m,d)];
+        const fut=isCur&&d>td;
+        rr(ctx,cx-BOX/2,cy-BOX/2,BOX,BOX,8,done?C.accentDim:C.surf2);
+        if(done){ctx.fillStyle=ac;ctx.font='bold 11px Inter,sans-serif';ctx.textAlign='center';ctx.fillText('✓',cx,cy+4);}
+        else if(isNeg&&raw){ctx.fillStyle='#f25c5c';ctx.font='bold 11px Inter,sans-serif';ctx.textAlign='center';ctx.fillText('✗',cx,cy+4);}
+        if(fut){ctx.globalAlpha=0.2;rr(ctx,cx-BOX/2,cy-BOX/2,BOX,BOX,8,C.surf2);ctx.globalAlpha=1;}
+      }
+      const st=monthStats(hab.id,y,m);
+      let ex2=sX+days*CELL;
+      ctx.font='700 10px Inter,sans-serif';ctx.textAlign='center';
+      ctx.fillStyle=ac;ctx.fillText(st.done,ex2+EXTRA_W[0]/2,ry+ROWH/2+4);ex2+=EXTRA_W[0];
+      const bx=ex2+6,bw=EXTRA_W[1]-12,bh=5,by=ry+ROWH/2-2;
+      rr(ctx,bx,by,bw,bh,3,C.border);
+      if(st.pct>0)rr(ctx,bx,by,bw*st.pct/100,bh,3,ac);
+      ctx.fillStyle=C.muted;ctx.font='600 8px Inter,sans-serif';
+      ctx.fillText(st.pct+'%',ex2+EXTRA_W[1]/2,ry+ROWH/2+10);
     }
-    const st=monthStats(hab.id,y,m);
-    let ex2=sX+days*CELL;
-    ctx.font='700 10px Inter,sans-serif';ctx.textAlign='center';
-    ctx.fillStyle=ac;ctx.fillText(st.done,ex2+EXTRA_W[0]/2,ry+ROWH/2+4);ex2+=EXTRA_W[0];
-    const bx=ex2+6,bw=EXTRA_W[1]-12,bh=5,by=ry+ROWH/2-2;
-    rr(ctx,bx,by,bw,bh,3,C.border);
-    if(st.pct>0)rr(ctx,bx,by,bw*st.pct/100,bh,3,ac);
-    ctx.fillStyle=C.muted;ctx.font='600 8px Inter,sans-serif';
-    ctx.fillText(st.pct+'%',ex2+EXTRA_W[1]/2,ry+ROWH/2+10);
   });
   ctx.strokeStyle=C.border;ctx.lineWidth=1;ctx.beginPath();rrPath(ctx,0,0,totalW,totalH,R);ctx.stroke();
 }
@@ -1609,6 +1945,7 @@ function renderAll(){
 
 loadTheme();
 renderAll();
+checkOnboarding();
 </script>
 </body>
 </html>
